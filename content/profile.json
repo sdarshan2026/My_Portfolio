@@ -1,0 +1,33 @@
+{
+  "name": "Darshan S",
+  "title": "Mechanical Engineering Student",
+  "tagline": "Mechanical Design / CAD / Automation / AI-Assisted Engineering",
+  "location": "Bengaluru, India",
+  "coordinates": "12.9716° N, 77.5946° E",
+  "year": "2026",
+  "status": "SYS_OPERATIONAL // UNDERGRADUATE",
+  "shortBio": "I build, analyze, and document systems across mechanical engineering, CAD modeling, mechanism design, automation, and computational workflows. Grounded in manufacturing fundamentals and physical principles, augmented with modern code.",
+  "about": {
+    "intro": "I am a Mechanical Engineering undergraduate focused on mechanical design, CAD modeling, kinematics, and modern engineering tooling. My interest lies at the intersection of classical mechanics and digital workflow acceleration—using computational tools, automation, and AI not as gimmicks, but to design, iterate, and build real-world physical hardware faster and with greater precision.",
+    "focusAreas": [
+      "Parametric 3D CAD modeling, geometric dimensioning and tolerancing (GD&T), and technical manufacturing drawings.",
+      "Mechanism synthesis, gear train design, stress analysis (FEA), and physical prototyping.",
+      "Developing Python-based CAD automation scripts, serial sensor data acquisition, and automated testing rigs.",
+      "Exploring AI-assisted engineering workflows for technical documentation, simulation post-processing, and design optimization."
+    ],
+    "philosophy": "Design begins with first principles—forces, material constraints, and manufacturing feasibility. Digital tools exist to serve physical reality."
+  },
+  "contact": {
+    "email": "darshan.engineering.archive@example.com",
+    "emailPlaceholder": "darshan[at]engineering-domain.com",
+    "github": "https://github.com/darshan-engineering",
+    "linkedin": "https://linkedin.com/in/darshan-engineering",
+    "cadRepo": "https://grabcad.com/darshan.engineering",
+    "resumeUrl": "#"
+  },
+  "metadata": {
+    "buildStandard": "ISO 128 / ASME Y14.5M",
+    "systemVersion": "ARCHIVE_V2.6",
+    "theme": "NOTHING_MONO_EDITORIAL"
+  }
+}

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" fill="none">
+  <rect width="1000" height="650" fill="#09090b" />
+  
+  <defs>
+    <pattern id="pgrid2" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#18181b" stroke-width="0.8" />
+    </pattern>
+  </defs>
+  <rect width="1000" height="650" fill="url(#pgrid2)" />
+  
+  <rect x="25" y="25" width="950" height="600" stroke="#27272a" stroke-width="1" fill="none" />
+  
+  <!-- Corner Crosshairs -->
+  <path d="M 15 25 L 35 25 M 25 15 L 25 35" stroke="#71717a" stroke-width="1.5" />
+  <path d="M 965 25 L 985 25 M 975 15 L 975 35" stroke="#71717a" stroke-width="1.5" />
+  <path d="M 15 625 L 35 625 M 25 615 L 25 635" stroke="#71717a" stroke-width="1.5" />
+  <path d="M 965 625 L 985 625 M 975 615 L 975 635" stroke="#71717a" stroke-width="1.5" />
+
+  <text x="45" y="55" font-family="monospace" font-size="13" fill="#a1a1aa" font-weight="600" letter-spacing="2">PRJ_002 // 5:1 EPICYCLIC PLANETARY GEARBOX</text>
+  <text x="45" y="75" font-family="monospace" font-size="11" fill="#71717a" letter-spacing="1.5">ASSEMBLY EXPLODED KINEMATIC VIEW // SUN (15T) + 3× PLANETS (20T) + RING (55T)</text>
+  <text x="955" y="55" text-anchor="end" font-family="monospace" font-size="12" fill="#71717a" letter-spacing="2">MODULE: 1.5mm // α: 20°</text>
+
+  <!-- Exploded Planetary Assembly -->
+  <g transform="translate(500, 330)">
+    <!-- Outer Ring Gear (Stationary Internal Gear) -->
+    <circle cx="0" cy="0" r="210" stroke="#ffffff" stroke-width="2" fill="#121214" />
+    <circle cx="0" cy="0" r="170" stroke="#a1a1aa" stroke-width="1.5" stroke-dasharray="4 4" fill="#09090b" />
+    <circle cx="0" cy="0" r="160" stroke="#ffffff" stroke-width="2" />
+    
+    <!-- Ring gear internal teeth notches -->
+    <g stroke="#ffffff" stroke-width="1.2">
+      <!-- Circle of small tooth indicators -->
+      <circle cx="0" cy="-165" r="3" fill="#ffffff" />
+      <circle cx="116" cy="-116" r="3" fill="#ffffff" />
+      <circle cx="165" cy="0" r="3" fill="#ffffff" />
+      <circle cx="116" cy="116" r="3" fill="#ffffff" />
+      <circle cx="0" cy="165" r="3" fill="#ffffff" />
+      <circle cx="-116" cy="116" r="3" fill="#ffffff" />
+      <circle cx="-165" cy="0" r="3" fill="#ffffff" />
+      <circle cx="-116" cy="-116" r="3" fill="#ffffff" />
+    </g>
+
+    <!-- Center Driving Sun Gear (15T) -->
+    <circle cx="0" cy="0" r="45" stroke="#ffffff" stroke-width="2" fill="#18181b" />
+    <circle cx="0" cy="0" r="35" stroke="#71717a" stroke-width="1" stroke-dasharray="2 2" />
+    <circle cx="0" cy="0" r="15" stroke="#ffffff" stroke-width="1.5" fill="#09090b" />
+    <!-- Center Bore Keyway -->
+    <rect x="-3" y="-18" width="6" height="6" fill="#ffffff" />
+
+    <!-- 3 Planet Gears (20T each at 120° spacing) -->
+    <!-- Planet 1 (Top) -->
+    <g transform="translate(0, -105)">
+      <circle cx="0" cy="0" r="55" stroke="#ffffff" stroke-width="2" fill="#18181b" />
+      <circle cx="0" cy="0" r="45" stroke="#71717a" stroke-width="1" stroke-dasharray="3 3" />
+      <circle cx="0" cy="0" r="18" stroke="#ffffff" stroke-width="1.5" fill="#121214" />
+      <circle cx="0" cy="0" r="10" stroke="#71717a" stroke-width="1" fill="#09090b" />
+      <line x1="-55" y1="0" x2="55" y2="0" stroke="#52525b" stroke-width="0.8" />
+      <line x1="0" y1="-55" x2="0" y2="55" stroke="#52525b" stroke-width="0.8" />
+    </g>
+
+    <!-- Planet 2 (Bottom Right: 120°) -->
+    <g transform="translate(91, 52.5)">
+      <circle cx="0" cy="0" r="55" stroke="#ffffff" stroke-width="2" fill="#18181b" />
+      <circle cx="0" cy="0" r="45" stroke="#71717a" stroke-width="1" stroke-dasharray="3 3" />
+      <circle cx="0" cy="0" r="18" stroke="#ffffff" stroke-width="1.5" fill="#121214" />
+      <circle cx="0" cy="0" r="10" stroke="#71717a" stroke-width="1" fill="#09090b" />
+    </g>
+
+    <!-- Planet 3 (Bottom Left: 240°) -->
+    <g transform="translate(-91, 52.5)">
+      <circle cx="0" cy="0" r="55" stroke="#ffffff" stroke-width="2" fill="#18181b" />
+      <circle cx="0" cy="0" r="45" stroke="#71717a" stroke-width="1" stroke-dasharray="3 3" />
+      <circle cx="0" cy="0" r="18" stroke="#ffffff" stroke-width="1.5" fill="#121214" />
+      <circle cx="0" cy="0" r="10" stroke="#71717a" stroke-width="1" fill="#09090b" />
+    </g>
+
+    <!-- Planet Carrier Cage Pitch Circle (Triangular Link) -->
+    <polygon points="0,-105 91,52.5 -91,52.5" fill="none" stroke="#71717a" stroke-width="1" stroke-dasharray="4 4" />
+
+    <!-- Kinematic Orbit Pitch Line -->
+    <circle cx="0" cy="0" r="105" stroke="#52525b" stroke-width="0.8" stroke-dasharray="6 3" />
+  </g>
+
+  <!-- Technical Callouts -->
+  <g transform="translate(45, 140)">
+    <rect x="0" y="0" width="220" height="90" fill="#121214" stroke="#27272a" stroke-width="1" />
+    <text x="15" y="22" font-family="monospace" font-size="11" fill="#ffffff" font-weight="600">TRANSMISSION RATIO</text>
+    <text x="15" y="42" font-family="monospace" font-size="13" fill="#e4e4e7">i = 1 + (Zr / Zs) = 5.0:1</text>
+    <text x="15" y="62" font-family="monospace" font-size="10" fill="#71717a">BACKLASH: 0.12 mm (Nominal)</text>
+    <text x="15" y="78" font-family="monospace" font-size="10" fill="#71717a">EFFICIENCY: 91.4% Tested</text>
+  </g>
+
+  <text x="45" y="605" font-family="monospace" font-size="11" fill="#71717a">BEARING SPEC: 3× 608-2RS DEEP GROOVE // DOWEL PIN TOLERANCE: Ø5.000 +0.005/-0.000 (m6 FIT)</text>
+</svg>

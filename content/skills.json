@@ -1,0 +1,56 @@
+[
+  {
+    "id": "01",
+    "category": "MECHANICAL & DESIGN",
+    "description": "Core physical principles, kinematic analysis, machine elements, and manufacturing constraints.",
+    "items": [
+      "Mechanical Design",
+      "Engineering Graphics",
+      "GD&T (ASME Y14.5)",
+      "Manufacturing Fundamentals",
+      "Mechanism Synthesis",
+      "Finite Element Analysis (FEA)",
+      "Sheet Metal Design",
+      "Design for 3D Printing (DFAM)"
+    ]
+  },
+  {
+    "id": "02",
+    "category": "CAD & MODELING TOOLS",
+    "description": "Parametric 3D solid modeling, assembly constraints, and 2D technical production drawings.",
+    "items": [
+      "FreeCAD (PartDesign, TechDraw, FEM)",
+      "AutoCAD (2D Drafting & Detailing)",
+      "SolidWorks (Part, Assembly & Drawings)",
+      "Fusion 360",
+      "OpenSCAD (Code-based CAD)",
+      "STEP / IGES / STL Pipeline"
+    ]
+  },
+  {
+    "id": "03",
+    "category": "COMPUTING & SCRIPTING",
+    "description": "Computational engineering, data logging, mathematical analysis, and automation scripts.",
+    "items": [
+      "Python (NumPy, SciPy, Matplotlib)",
+      "FreeCAD Python API (Macro Scripting)",
+      "Serial / Arduino Hardware Interfacing",
+      "HTML & CSS",
+      "SQL Fundamentals",
+      "Git & Version Control"
+    ]
+  },
+  {
+    "id": "04",
+    "category": "AUTOMATION & AI WORKFLOWS",
+    "description": "Applying automated pipelines and AI tooling to accelerate technical workflows.",
+    "items": [
+      "n8n Automation Pipelines",
+      "REST APIs & Webhooks",
+      "LLMs for Technical Documentation",
+      "Retrieval-Augmented Generation (RAG)",
+      "Automated CAD Bill of Materials (BOM)",
+      "AI-Assisted Code & Script Generation"
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" fill="none">
+  <rect width="1000" height="650" fill="#09090b" />
+  
+  <rect x="25" y="25" width="950" height="600" stroke="#27272a" stroke-width="1" fill="none" />
+  
+  <!-- Corner Crosshairs -->
+  <path d="M 15 25 L 35 25 M 25 15 L 25 35" stroke="#71717a" stroke-width="1.5" />
+  <path d="M 965 25 L 985 25 M 975 15 L 975 35" stroke="#71717a" stroke-width="1.5" />
+  <path d="M 15 625 L 35 625 M 25 615 L 25 635" stroke="#71717a" stroke-width="1.5" />
+  <path d="M 965 625 L 985 625 M 975 615 L 975 635" stroke="#71717a" stroke-width="1.5" />
+
+  <text x="45" y="55" font-family="monospace" font-size="13" fill="#a1a1aa" font-weight="600" letter-spacing="2">PRJ_003 // AUTOMATED BENCHTOP TENSILE TEST RIG</text>
+  <text x="45" y="75" font-family="monospace" font-size="11" fill="#71717a" letter-spacing="1.5">DUAL LEAD-SCREW MECHATRONIC TEST BENCH // 5 kN S-TYPE LOAD CELL // 24-BIT DAQ</text>
+
+  <!-- Tensile Rig Isometric Model -->
+  <g transform="translate(300, 80)">
+    <!-- Base Plate -->
+    <polygon points="50,450 350,450 450,400 150,400" fill="#18181b" stroke="#ffffff" stroke-width="2" />
+    
+    <!-- Left 2040 Column Extrusion -->
+    <path d="M 120 400 L 120 100 L 140 90 L 140 390 Z" fill="#27272a" stroke="#ffffff" stroke-width="1.5" />
+    <!-- Right 2040 Column Extrusion -->
+    <path d="M 320 400 L 320 100 L 340 90 L 340 390 Z" fill="#27272a" stroke="#ffffff" stroke-width="1.5" />
+
+    <!-- Top Crossbar Bridge -->
+    <polygon points="100,100 360,100 380,90 120,90" fill="#1f1f23" stroke="#ffffff" stroke-width="2" />
+
+    <!-- Twin T8 Lead Screws -->
+    <line x1="170" y1="100" x2="170" y2="400" stroke="#71717a" stroke-width="3" stroke-dasharray="2 2" />
+    <line x1="290" y1="100" x2="290" y2="400" stroke="#71717a" stroke-width="3" stroke-dasharray="2 2" />
+
+    <!-- Moving Crosshead (Driven Carriage) -->
+    <polygon points="110,230 350,230 380,215 140,215" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+    <polygon points="110,230 350,230 350,250 110,250" fill="#d4d4d8" stroke="#000000" stroke-width="1.5" />
+
+    <!-- S-Type Load Cell attached to Crosshead -->
+    <g transform="translate(215, 255)">
+      <rect x="0" y="0" width="30" height="45" fill="#121214" stroke="#ffffff" stroke-width="1.5" />
+      <path d="M 5 12 Q 15 5 25 12 M 5 33 Q 15 40 25 33" stroke="#ffffff" stroke-width="1" />
+    </g>
+
+    <!-- Upper Specimen Grip -->
+    <rect x="220" y="305" width="20" height="25" fill="#27272a" stroke="#ffffff" stroke-width="1.5" />
+
+    <!-- ASTM D638 Dogbone Specimen -->
+    <path d="M 226 330 L 234 330 L 232 340 L 232 370 L 234 380 L 226 380 L 228 370 L 228 340 Z" fill="#ffffff" stroke="#000000" stroke-width="0.8" />
+
+    <!-- Lower Fixed Grip -->
+    <rect x="220" y="380" width="20" height="25" fill="#27272a" stroke="#ffffff" stroke-width="1.5" />
+
+    <!-- Motor & Stepper at Base -->
+    <rect x="180" y="440" width="100" height="40" fill="#121214" stroke="#ffffff" stroke-width="1.5" />
+    <text x="230" y="465" text-anchor="middle" font-family="monospace" font-size="9" fill="#a1a1aa">NEMA 23 STEPPER</text>
+  </g>
+
+  <!-- Technical Specs Panel -->
+  <g transform="translate(45, 140)">
+    <rect x="0" y="0" width="230" height="110" fill="#121214" stroke="#27272a" stroke-width="1" />
+    <text x="15" y="25" font-family="monospace" font-size="11" fill="#ffffff" font-weight="600">CAPACITY & SPECS</text>
+    <text x="15" y="48" font-family="monospace" font-size="12" fill="#e4e4e7">MAX LOAD: 5,000 N (5kN)</text>
+    <text x="15" y="70" font-family="monospace" font-size="11" fill="#71717a">STROKE: 180 mm TRAVEL</text>
+    <text x="15" y="90" font-family="monospace" font-size="10" fill="#71717a">ACCURACY: ±0.05 N (24-bit ADC)</text>
+  </g>
+
+  <text x="45" y="605" font-family="monospace" font-size="11" fill="#71717a">CROSSHEAD SPEED: 0.5–50.0 mm/min (ISO 527 / ASTM D638) // MOTOR: CLOSED-LOOP STEPPER</text>
+</svg>

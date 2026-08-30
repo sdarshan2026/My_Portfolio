@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #09090b;
+    --foreground: #f4f4f5;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #ffffff;
+    color: #000000;
+  }
+}
+
+/* Custom crisp scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+  border-left: 1px solid #18181b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+/* Micro engineering grid overlay */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+.bg-dot-pattern {
+  background-size: 24px 24px;
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+}
+
+/* Technical hairline borders */
+.border-hairline {
+  border-width: 1px;
+}
+
+/* Markdown typography styles for project case studies */
+.prose-archive {
+  color: #d4d4d8;
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.prose-archive h1,
+.prose-archive h2,
+.prose-archive h3,
+.prose-archive h4 {
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose-archive h2 {
+  font-size: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #27272a;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-family: var(--font-geist-mono), monospace;
+}
+
+.prose-archive h3 {
+  font-size: 1.1rem;
+}
+
+.prose-archive p {
+  margin-bottom: 1.25rem;
+}
+
+.prose-archive ul,
+.prose-archive ol {
+  margin-top: 0.5rem;
+  margin-bottom: 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.prose-archive li {
+  margin-bottom: 0.4rem;
+  list-style-type: square;
+}
+
+.prose-archive hr {
+  border: 0;
+  border-top: 1px solid #27272a;
+  margin: 2.5rem 0;
+}
+
+.prose-archive strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.prose-archive code {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.85em;
+  background-color: #18181b;
+  border: 1px solid #27272a;
+  padding: 0.15rem 0.35rem;
+  color: #f4f4f5;
+}
+
+.prose-archive pre {
+  background-color: #121214;
+  border: 1px solid #27272a;
+  padding: 1rem;
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}

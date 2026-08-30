@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" fill="none">
+  <rect width="1000" height="650" fill="#09090b" />
+  
+  <!-- Technical Grid -->
+  <defs>
+    <pattern id="lgrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#18181b" stroke-width="0.8" />
+    </pattern>
+  </defs>
+  <rect width="1000" height="650" fill="url(#lgrid)" />
+  
+  <!-- Frame & Border -->
+  <rect x="25" y="25" width="950" height="600" stroke="#27272a" stroke-width="1" fill="none" />
+  
+  <!-- Corner Crosshairs -->
+  <path d="M 15 25 L 35 25 M 25 15 L 25 35" stroke="#71717a" stroke-width="1.5" />
+  <path d="M 965 25 L 985 25 M 975 15 L 975 35" stroke="#71717a" stroke-width="1.5" />
+  <path d="M 15 625 L 35 625 M 25 615 L 25 635" stroke="#71717a" stroke-width="1.5" />
+  <path d="M 965 625 L 985 625 M 975 615 L 975 635" stroke="#71717a" stroke-width="1.5" />
+
+  <!-- Top Metadata -->
+  <text x="45" y="55" font-family="monospace" font-size="13" fill="#a1a1aa" font-weight="600" letter-spacing="2">PART: PRJ_001 // L-BRACKET GUSSET MOUNT</text>
+  <text x="45" y="75" font-family="monospace" font-size="11" fill="#71717a" letter-spacing="1.5">VIEW: AXONOMETRIC 3D ISOMETRIC // 6061-T6 ALUMINUM</text>
+  <text x="955" y="55" text-anchor="end" font-family="monospace" font-size="12" fill="#71717a" letter-spacing="2">CAD_TOOL: FREECAD PARTDESIGN</text>
+
+  <!-- 3D Isometric Wireframe L-Bracket -->
+  <g transform="translate(150, 40)">
+    <!-- Base Plate Extrusion Isometric -->
+    <!-- Bottom horizontal flange -->
+    <path d="M 150 420 L 520 420 L 680 330 L 310 330 Z" fill="#121214" stroke="#ffffff" stroke-width="2" />
+    <path d="M 150 445 L 520 445 L 680 355 L 680 330 L 520 420 L 150 420 Z" fill="#18181b" stroke="#ffffff" stroke-width="2" />
+    <line x1="150" y1="420" x2="150" y2="445" stroke="#ffffff" stroke-width="2" />
+    <line x1="520" y1="420" x2="520" y2="445" stroke="#ffffff" stroke-width="2" />
+
+    <!-- Vertical Flange Upright -->
+    <path d="M 150 420 L 150 140 L 310 50 L 310 330 Z" fill="#18181b" stroke="#ffffff" stroke-width="2" />
+    <path d="M 150 140 L 180 140 L 340 50 L 310 50 Z" fill="#27272a" stroke="#ffffff" stroke-width="2" />
+    <path d="M 180 140 L 180 395 L 340 305 L 340 50 Z" fill="#121214" stroke="#ffffff" stroke-width="1.5" />
+
+    <!-- Central Triangular Stiffening Gusset Rib -->
+    <polygon points="230,370 230,190 250,180 250,360" fill="#27272a" stroke="#ffffff" stroke-width="1.5" />
+    <polygon points="230,370 250,360 460,360 440,370" fill="#1f1f23" stroke="#ffffff" stroke-width="1.5" />
+    <polygon points="250,180 250,360 460,360" fill="#18181b" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" />
+
+    <!-- Bolt Counterbore Holes (Isometric Ellipses) -->
+    <!-- Hole 1 on base -->
+    <ellipse cx="380" cy="385" rx="18" ry="10" fill="#09090b" stroke="#a1a1aa" stroke-width="1.5" />
+    <ellipse cx="380" cy="385" rx="11" ry="6" fill="#09090b" stroke="#71717a" stroke-width="1" />
+    
+    <!-- Hole 2 on base -->
+    <ellipse cx="560" cy="360" rx="18" ry="10" fill="#09090b" stroke="#a1a1aa" stroke-width="1.5" />
+    <ellipse cx="560" cy="360" rx="11" ry="6" fill="#09090b" stroke="#71717a" stroke-width="1" />
+
+    <!-- Hole 3 on vertical flange -->
+    <ellipse cx="230" cy="105" rx="12" ry="20" fill="#09090b" stroke="#a1a1aa" stroke-width="1.5" />
+    <ellipse cx="230" cy="105" rx="7" ry="12" fill="#09090b" stroke="#71717a" stroke-width="1" />
+
+    <!-- Dimension & Callout annotations -->
+    <!-- Height Dim -->
+    <line x1="110" y1="140" x2="110" y2="445" stroke="#71717a" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M 105 140 L 115 140 M 105 445 L 115 445" stroke="#71717a" stroke-width="1" />
+    <text x="85" y="300" text-anchor="middle" font-family="monospace" font-size="11" fill="#e4e4e7" transform="rotate(-90 85 300)">H = 80.00 mm</text>
+
+    <!-- Length Dim -->
+    <line x1="150" y1="480" x2="520" y2="480" stroke="#71717a" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M 150 475 L 150 485 M 520 475 L 520 485" stroke="#71717a" stroke-width="1" />
+    <text x="335" y="505" text-anchor="middle" font-family="monospace" font-size="11" fill="#e4e4e7">L = 120.00 mm</text>
+
+    <!-- Rib Thickness Callout -->
+    <line x1="360" y1="270" x2="480" y2="210" stroke="#a1a1aa" stroke-width="1" />
+    <circle cx="360" cy="270" r="2" fill="#ffffff" />
+    <text x="490" y="205" font-family="monospace" font-size="11" fill="#ffffff">GUSSET RIB: t = 4.5 mm (0.75× T_wall)</text>
+    <text x="490" y="222" font-family="monospace" font-size="10" fill="#71717a">STRESS REDUCTION: -42% DEFLECTION</text>
+  </g>
+
+  <!-- Bottom Spec Strip -->
+  <text x="45" y="605" font-family="monospace" font-size="11" fill="#71717a">MATERIAL: AL 6061-T6 // DENSITY: 2.70 g/cm³ // TOTAL MASS: 142.4 g // FACTOR OF SAFETY: 2.85</text>
+</svg>

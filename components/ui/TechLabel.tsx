@@ -1,0 +1,42 @@
+import React from "react";
+import { cn } from "@/lib/utils";
+
+interface TechLabelProps {
+  children: React.ReactNode;
+  variant?: "default" | "inverted" | "dim" | "bordered";
+  className?: string;
+  size?: "xs" | "sm" | "md";
+}
+
+export const TechLabel: React.FC<TechLabelProps> = ({
+  children,
+  variant = "default",
+  className,
+  size = "xs",
+}) => {
+  const sizeClasses = {
+    xs: "text-[10px] tracking-widest py-0.5 px-1.5",
+    sm: "text-xs tracking-wider py-1 px-2",
+    md: "text-sm tracking-wide py-1 px-2.5",
+  };
+
+  const variantClasses = {
+    default: "bg-surface-900/80 text-surface-400 border border-surface-800",
+    inverted: "bg-white text-black font-semibold border border-white",
+    dim: "bg-transparent text-surface-500 border border-surface-800/50",
+    bordered: "bg-black/50 text-surface-300 border border-surface-700",
+  };
+
+  return (
+    <span
+      className={cn(
+        "inline-flex items-center font-mono uppercase select-none transition-colors duration-150",
+        sizeClasses[size],
+        variantClasses[variant],
+        className
+      )}
+    >
+      {children}
+    </span>
+  );
+};

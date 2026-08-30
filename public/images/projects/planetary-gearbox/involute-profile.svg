@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" fill="none">
+  <rect width="1000" height="650" fill="#09090b" />
+  <rect x="25" y="25" width="950" height="600" stroke="#27272a" stroke-width="1" fill="none" />
+
+  <text x="45" y="55" font-family="monospace" font-size="13" fill="#a1a1aa" font-weight="600" letter-spacing="2">INVOLUTE TOOTH PROFILE & PRESSURE ANGLE GEOMETRY</text>
+  <text x="45" y="75" font-family="monospace" font-size="11" fill="#71717a" letter-spacing="1.5">BASE CIRCLE UNWRAP // CONTACT LINE AT α = 20.0°</text>
+
+  <!-- Involute Curve Generation Diagram -->
+  <g transform="translate(180, 100)">
+    <!-- Base Circle & Pitch Circle -->
+    <path d="M 50 400 A 300 300 0 0 1 550 400" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="4 4" fill="none" />
+    <path d="M 70 370 A 330 330 0 0 1 530 370" stroke="#71717a" stroke-width="1.5" fill="none" />
+    <path d="M 90 340 A 360 360 0 0 1 510 340" stroke="#ffffff" stroke-width="2" fill="none" />
+
+    <!-- Involute Tooth Flank Curve -->
+    <path d="M 300 340 Q 320 280 370 200 Q 390 160 410 130" stroke="#ffffff" stroke-width="2.5" fill="none" />
+    <path d="M 260 340 Q 240 280 190 200 Q 170 160 150 130" stroke="#ffffff" stroke-width="2.5" fill="none" />
+    <!-- Tooth Top Land -->
+    <path d="M 410 130 Q 280 110 150 130" stroke="#ffffff" stroke-width="2" fill="#18181b" />
+    <!-- Tooth Root Fillet -->
+    <path d="M 300 340 Q 305 370 290 390" stroke="#a1a1aa" stroke-width="1.5" />
+    <path d="M 260 340 Q 255 370 270 390" stroke="#a1a1aa" stroke-width="1.5" />
+
+    <!-- Line of Action (Pressure Line) -->
+    <line x1="120" y1="80" x2="480" y2="380" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="6 3" />
+    
+    <!-- Pressure Angle Arc -->
+    <path d="M 300 230 A 60 60 0 0 1 350 250" stroke="#ffffff" stroke-width="1.5" fill="none" />
+    <text x="365" y="245" font-family="monospace" font-size="12" fill="#ffffff">α = 20°</text>
+
+    <!-- Mathematical Equation Tag -->
+    <g transform="translate(420, 80)">
+      <rect x="0" y="0" width="280" height="110" fill="#121214" stroke="#27272a" stroke-width="1" />
+      <text x="15" y="25" font-family="monospace" font-size="11" fill="#ffffff" font-weight="600">INVOLUTE EQUATION</text>
+      <text x="15" y="50" font-family="monospace" font-size="12" fill="#e4e4e7">x = r_b · (cos φ + φ·sin φ)</text>
+      <text x="15" y="72" font-family="monospace" font-size="12" fill="#e4e4e7">y = r_b · (sin φ - φ·cos φ)</text>
+      <text x="15" y="95" font-family="monospace" font-size="10" fill="#71717a">WHERE r_b = r_pitch · cos(20°)</text>
+    </g>
+  </g>
+
+  <text x="45" y="605" font-family="monospace" font-size="11" fill="#71717a">SYNTHESIS: PYTHON PARAMETRIC SCRIPT → FREECAD TECHDRAW & STEP EXPORT</text>
+</svg>

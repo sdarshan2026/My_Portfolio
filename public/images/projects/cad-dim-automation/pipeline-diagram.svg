@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" fill="none">
+  <rect width="1000" height="650" fill="#09090b" />
+  <rect x="25" y="25" width="950" height="600" stroke="#27272a" stroke-width="1" fill="none" />
+
+  <text x="45" y="55" font-family="monospace" font-size="13" fill="#a1a1aa" font-weight="600" letter-spacing="2">PRJ_004 // AUTOMATED CAD PIPELINE ARCHITECTURE</text>
+  <text x="45" y="75" font-family="monospace" font-size="11" fill="#71717a" letter-spacing="1.5">HEADLESS FREECAD → TOPOLOGY PARSER → DIMENSION MATRICES → SVG TECHDRAW & CSV BOM</text>
+
+  <!-- Flowchart Pipeline -->
+  <g transform="translate(60, 160)">
+    <!-- Stage 1: Input STEP / FCStd -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="180" height="180" fill="#121214" stroke="#ffffff" stroke-width="1.5" />
+      <text x="90" y="40" font-family="monospace" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">INPUT STAGE</text>
+      <text x="90" y="75" font-family="monospace" font-size="11" fill="#a1a1aa" text-anchor="middle">.FCStd / .STEP</text>
+      <text x="90" y="100" font-family="monospace" font-size="10" fill="#71717a" text-anchor="middle">SOLID CAD MODELS</text>
+      <text x="90" y="135" font-family="monospace" font-size="9" fill="#71717a" text-anchor="middle">BATCH REPO DIR</text>
+    </g>
+
+    <line x1="180" y1="90" x2="240" y2="90" stroke="#ffffff" stroke-width="2" />
+    <polygon points="240,90 230,85 230,95" fill="#ffffff" />
+
+    <!-- Stage 2: Geometric Processing -->
+    <g transform="translate(240, 0)">
+      <rect x="0" y="0" width="200" height="180" fill="#18181b" stroke="#ffffff" stroke-width="1.5" />
+      <text x="100" y="40" font-family="monospace" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">PCA ALGORITHM</text>
+      <text x="100" y="70" font-family="monospace" font-size="10" fill="#a1a1aa" text-anchor="middle">BOUNDING BOX PCA</text>
+      <text x="100" y="95" font-family="monospace" font-size="10" fill="#a1a1aa" text-anchor="middle">CYLINDER RECOGNITION</text>
+      <text x="100" y="125" font-family="monospace" font-size="9" fill="#71717a" text-anchor="middle">MASS TENSOR EVAL</text>
+      <text x="100" y="150" font-family="monospace" font-size="9" fill="#71717a" text-anchor="middle">0.38s / SOLID</text>
+    </g>
+
+    <line x1="440" y1="90" x2="500" y2="90" stroke="#ffffff" stroke-width="2" />
+    <polygon points="500,90 490,85 490,95" fill="#ffffff" />
+
+    <!-- Stage 3: Dimension Engine -->
+    <g transform="translate(500, 0)">
+      <rect x="0" y="0" width="180" height="180" fill="#121214" stroke="#ffffff" stroke-width="1.5" />
+      <text x="90" y="40" font-family="monospace" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">TECHDRAW API</text>
+      <text x="90" y="70" font-family="monospace" font-size="10" fill="#a1a1aa" text-anchor="middle">ORTHO PROJECTION</text>
+      <text x="90" y="95" font-family="monospace" font-size="10" fill="#a1a1aa" text-anchor="middle">AUTO-DIMENSIONING</text>
+      <text x="90" y="125" font-family="monospace" font-size="9" fill="#71717a" text-anchor="middle">ISO A3 TEMPLATE</text>
+    </g>
+
+    <line x1="680" y1="90" x2="740" y2="90" stroke="#ffffff" stroke-width="2" />
+    <polygon points="740,90 730,85 730,95" fill="#ffffff" />
+
+    <!-- Stage 4: Artifacts Export -->
+    <g transform="translate(740, 0)">
+      <rect x="0" y="0" width="150" height="180" fill="#18181b" stroke="#ffffff" stroke-width="1.5" />
+      <text x="75" y="40" font-family="monospace" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">OUTPUTS</text>
+      <text x="75" y="70" font-family="monospace" font-size="10" fill="#a1a1aa" text-anchor="middle">VECTOR SVG</text>
+      <text x="75" y="95" font-family="monospace" font-size="10" fill="#a1a1aa" text-anchor="middle">MACHINING DXF</text>
+      <text x="75" y="120" font-family="monospace" font-size="10" fill="#a1a1aa" text-anchor="middle">CSV BOM LIST</text>
+      <text x="75" y="145" font-family="monospace" font-size="9" fill="#71717a" text-anchor="middle">READY TO SHIP</text>
+    </g>
+  </g>
+
+  <text x="45" y="605" font-family="monospace" font-size="11" fill="#71717a">INTEGRATION: GIT PRE-COMMIT HOOK / CLI BATCH PROCESSOR // FREECAD 0.21+ COMPLIANT</text>
+</svg>

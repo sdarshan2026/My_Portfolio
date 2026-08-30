@@ -1,0 +1,46 @@
+[
+  {
+    "id": "WORK_001",
+    "period": "2023 — PRESENT",
+    "role": "Mechanical Engineering Undergraduate",
+    "organization": "Engineering Institution // Academic Archive",
+    "location": "Bengaluru, India",
+    "type": "ACADEMIC & LABORATORY",
+    "description": "Engaged in core coursework including Strength of Materials, Kinematics & Dynamics of Machines, Fluid Mechanics, Thermodynamics, and Manufacturing Technology. Hands-on laboratory practice in machine shop tooling, metrology, and materials testing.",
+    "highlights": [
+      "Completed engineering drawing coursework adhering strictly to standard drafting conventions (first-angle & third-angle projections).",
+      "Conducted physical tensile, hardness, and impact tests on various alloy specimens in the materials testing laboratory.",
+      "Developed parametric CAD models and conducted stress analyses for machine component design assignments."
+    ],
+    "tools": ["FreeCAD", "AutoCAD", "SolidWorks", "Python", "Engineering Graphics"]
+  },
+  {
+    "id": "WORK_002",
+    "period": "2024 — PRESENT",
+    "role": "Independent CAD & Mechanism Prototyping",
+    "organization": "Self-Directed Engineering Projects",
+    "location": "Personal Lab",
+    "type": "EXPERIMENTAL BUILDS",
+    "description": "Designing, 3D printing, and testing mechanical mechanisms, gear trains, and custom mounting hardware. Documenting CAD assemblies, stress calculations, and tolerance fits (ISO 286).",
+    "highlights": [
+      "Designed and 3D printed a modular 5:1 compound planetary reduction gearbox with zero-backlash tuning.",
+      "Engineered parametric structural brackets with optimized mass-to-stiffness ratios using rib reinforcements.",
+      "Implemented automated Python scripts to extract dimensional parameters directly from CAD solid geometries."
+    ],
+    "tools": ["Parametric CAD", "DFAM (3D Printing)", "Python", "FEA Analysis"]
+  },
+  {
+    "id": "WORK_003",
+    "period": "2025 — FUTURE",
+    "role": "Mechanical / Automation Engineering Intern",
+    "organization": "Open for Internship & Research Collaborations",
+    "location": "Bengaluru / Remote",
+    "type": "FUTURE ROLE PLACEHOLDER",
+    "description": "Seeking opportunities in Mechanical Design, CAD Modeling, Mechanism Development, Robotics Hardware, or Computational Engineering.",
+    "highlights": [
+      "Ready to contribute to CAD modeling, drafting, prototyping, and test automation.",
+      "Eager to learn industrial production standards and manufacturing line operations."
+    ],
+    "tools": ["SolidWorks", "FreeCAD", "Python", "Hardware Prototyping"]
+  }
+]

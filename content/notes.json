@@ -1,0 +1,38 @@
+[
+  {
+    "id": "NOTE_001",
+    "date": "2026.04",
+    "title": "Involute Gear Tooth Profile Generation in Code vs GUI CAD",
+    "category": "CAD / KINEMATICS",
+    "tags": ["GEARS", "PYTHON", "FREECAD", "KINEMATICS"],
+    "summary": "Compared mathematical involute curve equation generation via Python scripts versus standard CAD GUI sketch fillets. Parametric curve interpolation eliminated tooth undercut on 14-tooth small pinions without requiring profile shift coefficients.",
+    "takeaways": "Mathematical scripting gives exact control over pressure angles and contact ratios that GUI splines often approximate imperfectly."
+  },
+  {
+    "id": "NOTE_002",
+    "date": "2026.03",
+    "title": "FDM 3D Printing Anisotropic Tensile Strength Observations",
+    "category": "MANUFACTURING / MATERIALS",
+    "tags": ["3D PRINTING", "DFAM", "PLA", "TENSILE TESTING"],
+    "summary": "Conducted tensile pull tests on standard ASTM D638 Type IV specimens printed in Flat (XY), Edge (XZ), and Upright (ZX) orientations. Z-axis inter-layer adhesion yielded approximately 48% of the tensile strength of the continuous XY filament strands.",
+    "takeaways": "Always orient critical bending and shear planes parallel to the print bed layers, or introduce vertical structural fastners to carry tensile loads."
+  },
+  {
+    "id": "NOTE_003",
+    "date": "2026.02",
+    "title": "Automating BOM (Bill of Materials) Extraction with Python and FreeCAD API",
+    "category": "AUTOMATION / SCRIPTING",
+    "tags": ["FREECAD", "PYTHON", "AUTOMATION", "BOM"],
+    "summary": "Built a 40-line Python macro that traverses the active FreeCAD document tree, extracts volume, bounding box, material density properties, and exports a standardized CSV Bill of Materials with estimated part mass in grams.",
+    "takeaways": "Reduced manual drafting spreadsheet export time from 15 minutes per assembly to a single keystroke."
+  },
+  {
+    "id": "NOTE_004",
+    "date": "2026.01",
+    "title": "GD&T True Position Tolerancing vs Coordinate Tolerancing in Mating Plates",
+    "category": "ENGINEERING GRAPHICS",
+    "tags": ["GD&T", "ASME Y14.5", "TOLERANCE", "METROLOGY"],
+    "summary": "Analyzed 4-hole circular bolt pattern alignment. Switching from rectangular coordinate limits (±0.2mm) to diametrical true position (Ø0.28mm at MMC) yielded a 57% increase in permissible manufacturing tolerance zone without compromising bolt clearance.",
+    "takeaways": "True position with Maximum Material Condition (MMC) prevents rejecting functional parts that fit perfectly."
+  }
+]
