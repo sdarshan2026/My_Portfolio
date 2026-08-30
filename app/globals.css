@@ -4,15 +4,22 @@
 
 @layer base {
   :root {
+    --background: #fafafa;
+    --foreground: #09090b;
+    --dot-color: rgba(0, 0, 0, 0.12);
+  }
+
+  .dark {
     --background: #09090b;
     --foreground: #f4f4f5;
+    --dot-color: rgba(255, 255, 255, 0.12);
   }
 
   html {
     scroll-behavior: smooth;
-    color-scheme: dark;
     background-color: var(--background);
     color: var(--foreground);
+    transition: background-color 0.2s ease, color 0.2s ease;
   }
 
   body {
@@ -25,6 +32,11 @@
   }
 
   ::selection {
+    background-color: #000000;
+    color: #ffffff;
+  }
+
+  .dark ::selection {
     background-color: #ffffff;
     color: #000000;
   }
@@ -37,16 +49,29 @@
 }
 
 ::-webkit-scrollbar-track {
+  background: #fafafa;
+  border-left: 1px solid #e4e4e7;
+}
+
+.dark ::-webkit-scrollbar-track {
   background: #09090b;
   border-left: 1px solid #18181b;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #27272a;
+  background: #d4d4d8;
   border-radius: 0px;
 }
 
+.dark ::-webkit-scrollbar-thumb {
+  background: #27272a;
+}
+
 ::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
   background: #52525b;
 }
 
@@ -54,13 +79,19 @@
 .bg-grid-pattern {
   background-size: 32px 32px;
   background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+}
+
+.dark .bg-grid-pattern {
+  background-image: 
     linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
 }
 
 .bg-dot-pattern {
   background-size: 24px 24px;
-  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-image: radial-gradient(circle, var(--dot-color) 1px, transparent 1px);
 }
 
 /* Technical hairline borders */
@@ -70,29 +101,44 @@
 
 /* Markdown typography styles for project case studies */
 .prose-archive {
-  color: #d4d4d8;
+  color: #3f3f46;
   font-size: 0.95rem;
   line-height: 1.75;
+}
+
+.dark .prose-archive {
+  color: #d4d4d8;
 }
 
 .prose-archive h1,
 .prose-archive h2,
 .prose-archive h3,
 .prose-archive h4 {
-  color: #ffffff;
+  color: #09090b;
   font-weight: 600;
   letter-spacing: -0.02em;
   margin-top: 2rem;
   margin-bottom: 0.75rem;
 }
 
+.dark .prose-archive h1,
+.dark .prose-archive h2,
+.dark .prose-archive h3,
+.dark .prose-archive h4 {
+  color: #ffffff;
+}
+
 .prose-archive h2 {
   font-size: 1.25rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid #27272a;
+  border-bottom: 1px solid #e4e4e7;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   font-family: var(--font-geist-mono), monospace;
+}
+
+.dark .prose-archive h2 {
+  border-bottom: 1px solid #27272a;
 }
 
 .prose-archive h3 {
@@ -117,28 +163,49 @@
 
 .prose-archive hr {
   border: 0;
-  border-top: 1px solid #27272a;
+  border-top: 1px solid #e4e4e7;
   margin: 2.5rem 0;
 }
 
+.dark .prose-archive hr {
+  border-top: 1px solid #27272a;
+}
+
 .prose-archive strong {
-  color: #ffffff;
+  color: #000000;
   font-weight: 600;
+}
+
+.dark .prose-archive strong {
+  color: #ffffff;
 }
 
 .prose-archive code {
   font-family: var(--font-geist-mono), monospace;
   font-size: 0.85em;
+  background-color: #f4f4f5;
+  border: 1px solid #e4e4e7;
+  padding: 0.15rem 0.35rem;
+  color: #18181b;
+}
+
+.dark .prose-archive code {
   background-color: #18181b;
   border: 1px solid #27272a;
-  padding: 0.15rem 0.35rem;
   color: #f4f4f5;
 }
 
 .prose-archive pre {
-  background-color: #121214;
-  border: 1px solid #27272a;
+  background-color: #f4f4f5;
+  border: 1px solid #e4e4e7;
   padding: 1rem;
   overflow-x: auto;
   margin-bottom: 1.5rem;
+  color: #18181b;
+}
+
+.dark .prose-archive pre {
+  background-color: #121214;
+  border: 1px solid #27272a;
+  color: #f4f4f5;
 }

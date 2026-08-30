@@ -39,15 +39,16 @@ export const MonoButton = React.forwardRef<HTMLButtonElement, MonoButtonProps>(
 
     const variantClasses = {
       primary:
-        "bg-white text-black border border-white hover:bg-surface-200 active:bg-surface-300 font-medium",
+        "bg-black dark:bg-white text-white dark:text-black border border-black dark:border-white hover:bg-surface-800 dark:hover:bg-surface-200 active:opacity-90 font-medium",
       secondary:
-        "bg-surface-900 text-surface-200 border border-surface-800 hover:border-surface-600 hover:text-white hover:bg-surface-850",
+        "bg-surface-100 dark:bg-surface-900 text-surface-800 dark:text-surface-200 border border-surface-300 dark:border-surface-800 hover:border-black dark:hover:border-surface-600 hover:text-black dark:hover:text-white",
       outline: cn(
-        "bg-black/60 backdrop-blur-sm text-surface-300 border border-surface-800 hover:border-surface-400 hover:text-white hover:bg-surface-900 transition-all duration-150",
-        isActive && "bg-white text-black border-white hover:bg-surface-200 hover:text-black font-semibold"
+        "bg-white/80 dark:bg-black/60 backdrop-blur-sm text-surface-800 dark:text-surface-300 border border-surface-300 dark:border-surface-800 hover:border-black dark:hover:border-surface-400 hover:text-black dark:hover:text-white hover:bg-surface-50 dark:hover:bg-surface-900 transition-all duration-150",
+        isActive &&
+          "bg-black dark:bg-white text-white dark:text-black border-black dark:border-white hover:bg-surface-800 dark:hover:bg-surface-200 font-semibold"
       ),
       ghost:
-        "bg-transparent text-surface-400 border border-transparent hover:text-white hover:bg-surface-900/50",
+        "bg-transparent text-surface-600 dark:text-surface-400 border border-transparent hover:text-black dark:hover:text-white hover:bg-surface-100 dark:hover:bg-surface-900/50",
     };
 
     const content = (

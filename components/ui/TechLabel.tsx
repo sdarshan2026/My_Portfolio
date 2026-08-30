@@ -21,10 +21,14 @@ export const TechLabel: React.FC<TechLabelProps> = ({
   };
 
   const variantClasses = {
-    default: "bg-surface-900/80 text-surface-400 border border-surface-800",
-    inverted: "bg-white text-black font-semibold border border-white",
-    dim: "bg-transparent text-surface-500 border border-surface-800/50",
-    bordered: "bg-black/50 text-surface-300 border border-surface-700",
+    default:
+      "bg-surface-100 dark:bg-surface-900/80 text-surface-700 dark:text-surface-400 border border-surface-300 dark:border-surface-800",
+    inverted:
+      "bg-black dark:bg-white text-white dark:text-black font-semibold border border-black dark:border-white",
+    dim:
+      "bg-transparent text-surface-600 dark:text-surface-400 border border-surface-300 dark:border-surface-800/50",
+    bordered:
+      "bg-white/90 dark:bg-black/50 text-surface-800 dark:text-surface-300 border border-surface-300 dark:border-surface-700",
   };
 
   return (

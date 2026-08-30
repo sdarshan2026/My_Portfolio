@@ -29,7 +29,7 @@ export default async function HomePage() {
   ]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-background text-foreground bg-dot-pattern">
+    <div className="min-h-screen flex flex-col bg-background text-foreground bg-dot-pattern transition-colors duration-200">
       <Header
         systemVersion={profile.metadata.systemVersion}
         coordinates={profile.coordinates}
@@ -42,7 +42,7 @@ export default async function HomePage() {
         {/* The Vertical Button Navigation Index / Control Panel (In-Flow, Never Overlapping) */}
         <section
           id="index-control-panel"
-          className="my-12 sm:my-16 p-4 sm:p-6 lg:p-8 border border-surface-800 bg-surface-950/60"
+          className="my-12 sm:my-16 p-4 sm:p-6 lg:p-8 border border-surface-300 dark:border-surface-800 bg-white dark:bg-surface-950/60 shadow-sm"
         >
           <VerticalNav />
         </section>

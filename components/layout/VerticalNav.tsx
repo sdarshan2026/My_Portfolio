@@ -97,14 +97,14 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({ className }) => {
     >
       <div className="space-y-3">
         {/* Index Control Panel Title Bar */}
-        <div className="flex items-center justify-between pb-3 border-b border-surface-800 text-[11px] font-mono text-surface-400 uppercase tracking-widest px-1">
+        <div className="flex items-center justify-between pb-3 border-b border-surface-200 dark:border-surface-800 text-[11px] font-mono text-surface-500 dark:text-surface-400 uppercase tracking-widest px-1">
           <span className="flex items-center space-x-2">
-            <span className="w-1.5 h-1.5 bg-white inline-block" />
-            <span className="text-white font-semibold">
+            <span className="w-1.5 h-1.5 bg-black dark:bg-white inline-block" />
+            <span className="text-black dark:text-white font-semibold">
               INDEX // CONTROL PANEL
             </span>
           </span>
-          <span className="text-surface-400 font-mono text-[10px]">
+          <span className="text-surface-500 dark:text-surface-400 font-mono text-[10px]">
             KEYBOARD SHORTCUTS [1 - 6]
           </span>
         </div>
@@ -120,8 +120,8 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({ className }) => {
                 className={cn(
                   "group relative w-full flex items-center justify-between px-4 py-3 sm:px-5 sm:py-3.5 text-xs sm:text-sm font-mono tracking-wider transition-all duration-150 border text-left cursor-pointer",
                   isActive
-                    ? "bg-white text-black border-white font-semibold shadow-md"
-                    : "bg-surface-950/80 text-surface-300 border-surface-800 hover:border-surface-500 hover:text-white hover:bg-surface-900"
+                    ? "bg-black dark:bg-white text-white dark:text-black border-black dark:border-white font-semibold shadow-md"
+                    : "bg-white dark:bg-surface-950/80 text-surface-800 dark:text-surface-300 border-surface-300 dark:border-surface-800 hover:border-black dark:hover:border-surface-500 hover:text-black dark:hover:text-white hover:bg-surface-50 dark:hover:bg-surface-900"
                 )}
               >
                 {/* Left side: [ 01 / SECTION TITLE ] + Subtitle */}
@@ -131,8 +131,8 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({ className }) => {
                       className={cn(
                         "text-xs font-mono",
                         isActive
-                          ? "text-black font-bold"
-                          : "text-surface-400 group-hover:text-surface-300"
+                          ? "text-white dark:text-black font-bold"
+                          : "text-surface-400 dark:text-surface-500 group-hover:text-black dark:group-hover:text-surface-300"
                       )}
                     >
                       [ {item.num} /
@@ -144,8 +144,8 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({ className }) => {
                       className={cn(
                         "text-xs font-mono",
                         isActive
-                          ? "text-black font-bold"
-                          : "text-surface-400 group-hover:text-surface-300"
+                          ? "text-white dark:text-black font-bold"
+                          : "text-surface-400 dark:text-surface-500 group-hover:text-black dark:group-hover:text-surface-300"
                       )}
                     >
                       ]
@@ -156,7 +156,9 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({ className }) => {
                     <span
                       className={cn(
                         "text-[10px] font-mono tracking-widest uppercase hidden md:inline",
-                        isActive ? "text-black/70" : "text-surface-400"
+                        isActive
+                          ? "text-white/70 dark:text-black/70"
+                          : "text-surface-500 dark:text-surface-400"
                       )}
                     >
                       // {item.category}
@@ -170,7 +172,9 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({ className }) => {
                     <span
                       className={cn(
                         "text-[11px] font-mono",
-                        isActive ? "text-black/80 font-bold" : "text-surface-400"
+                        isActive
+                          ? "text-white/80 dark:text-black/80 font-bold"
+                          : "text-surface-500 dark:text-surface-400"
                       )}
                     >
                       ({item.count})
@@ -180,8 +184,8 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({ className }) => {
                     className={cn(
                       "text-xs sm:text-sm font-bold transition-transform duration-150",
                       isActive
-                        ? "text-black translate-x-1"
-                        : "text-surface-400 opacity-60 group-hover:opacity-100 group-hover:text-white group-hover:translate-x-1"
+                        ? "text-white dark:text-black translate-x-1"
+                        : "text-surface-400 dark:text-surface-500 opacity-60 group-hover:opacity-100 group-hover:text-black dark:group-hover:text-white group-hover:translate-x-1"
                     )}
                   >
                     {isActive ? "●" : "→"}

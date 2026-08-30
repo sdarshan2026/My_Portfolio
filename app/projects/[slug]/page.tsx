@@ -56,7 +56,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
     currentIndex < allProjects.length - 1 ? allProjects[currentIndex + 1] : null;
 
   return (
-    <div className="min-h-screen flex flex-col bg-background text-foreground bg-dot-pattern">
+    <div className="min-h-screen flex flex-col bg-background text-foreground bg-dot-pattern transition-colors duration-200">
       <Header />
 
       <main className="flex-grow max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
@@ -68,16 +68,16 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         </div>
 
         {/* Project Header Spec Banner */}
-        <header className="border border-surface-800 bg-surface-950 p-6 sm:p-8 space-y-6 mb-10">
+        <header className="border border-surface-300 dark:border-surface-800 bg-white dark:bg-surface-950 p-6 sm:p-8 space-y-6 mb-10 shadow-sm">
           {/* Top Meta Strip */}
-          <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-surface-800 font-mono text-xs text-surface-400">
+          <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-surface-200 dark:border-surface-800 font-mono text-xs text-surface-500 dark:text-surface-400">
             <div className="flex items-center space-x-3">
-              <Crosshair size={10} />
-              <span className="text-white font-bold tracking-widest text-sm sm:text-base">
+              <Crosshair size={10} className="text-surface-400 dark:text-surface-500" />
+              <span className="text-black dark:text-white font-bold tracking-widest text-sm sm:text-base">
                 {project.partNumber}
               </span>
-              <span className="text-surface-600">//</span>
-              <span className="tracking-wider uppercase text-surface-300">
+              <span className="text-surface-300 dark:text-surface-600">//</span>
+              <span className="tracking-wider uppercase text-surface-700 dark:text-surface-300">
                 {project.category}
               </span>
             </div>
@@ -86,14 +86,14 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               <TechLabel variant={project.status === "COMPLETED" || project.status === "VALIDATED" ? "default" : "inverted"} size="xs">
                 STATUS: {project.status}
               </TechLabel>
-              <span className="text-surface-700 hidden sm:inline">|</span>
-              <span className="text-surface-400 hidden sm:inline">{project.date}</span>
+              <span className="text-surface-300 dark:text-surface-700 hidden sm:inline">|</span>
+              <span className="text-surface-500 dark:text-surface-400 hidden sm:inline">{project.date}</span>
             </div>
           </div>
 
           {/* Title & Tagline */}
           <div className="space-y-2">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white font-sans">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-black dark:text-white font-sans">
               {project.title}
             </h1>
           </div>
@@ -109,7 +109,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         </header>
 
         {/* Hero Visual Display */}
-        <div className="relative aspect-[16/9] w-full bg-surface-950 border border-surface-800 overflow-hidden mb-12">
+        <div className="relative aspect-[16/9] w-full bg-surface-100 dark:bg-surface-950 border border-surface-300 dark:border-surface-800 overflow-hidden mb-12 shadow-sm">
           <Image
             src={project.thumbnail}
             alt={project.title}
@@ -141,7 +141,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         )}
 
         {/* Markdown Engineering Case Study Body */}
-        <article className="border-t border-surface-800 pt-8 mb-12">
+        <article className="border-t border-surface-200 dark:border-surface-800 pt-8 mb-12">
           <div
             className="prose-archive max-w-none"
             dangerouslySetInnerHTML={{ __html: project.contentHtml }}
@@ -159,9 +159,9 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         )}
 
         {/* Action Bar (GitHub / CAD Repository) */}
-        <div className="border border-surface-800 bg-surface-950 p-6 flex flex-col sm:flex-row items-center justify-between gap-4 mb-12 font-mono">
-          <div className="text-xs text-surface-400">
-            <span className="text-white font-semibold block mb-0.5">
+        <div className="border border-surface-300 dark:border-surface-800 bg-white dark:bg-surface-950 p-6 flex flex-col sm:flex-row items-center justify-between gap-4 mb-12 font-mono shadow-sm">
+          <div className="text-xs text-surface-600 dark:text-surface-400">
+            <span className="text-black dark:text-white font-semibold block mb-0.5">
               SOURCE ARTIFACTS & CAD REPOSITORY
             </span>
             <span>Review 3D solid STEP files, engineering drawings & scripts.</span>
@@ -193,14 +193,14 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         </div>
 
         {/* Next / Previous Project Navigation */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-8 border-t border-surface-800 font-mono text-xs">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-8 border-t border-surface-200 dark:border-surface-800 font-mono text-xs">
           {prevProject ? (
             <Link
               href={`/projects/${prevProject.slug}`}
-              className="border border-surface-800 p-4 hover:border-surface-600 bg-surface-950/60 transition-colors space-y-1 block"
+              className="border border-surface-300 dark:border-surface-800 p-4 hover:border-black dark:hover:border-surface-600 bg-white dark:bg-surface-950/60 transition-colors space-y-1 block shadow-sm"
             >
-              <div className="text-surface-400">← PREVIOUS ENTRY [{prevProject.partNumber}]</div>
-              <div className="text-white font-bold truncate text-sm">
+              <div className="text-surface-500 dark:text-surface-400">← PREVIOUS ENTRY [{prevProject.partNumber}]</div>
+              <div className="text-black dark:text-white font-bold truncate text-sm">
                 {prevProject.title}
               </div>
             </Link>
@@ -211,10 +211,10 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           {nextProject ? (
             <Link
               href={`/projects/${nextProject.slug}`}
-              className="border border-surface-800 p-4 hover:border-surface-600 bg-surface-950/60 transition-colors space-y-1 block sm:text-right"
+              className="border border-surface-300 dark:border-surface-800 p-4 hover:border-black dark:hover:border-surface-600 bg-white dark:bg-surface-950/60 transition-colors space-y-1 block sm:text-right shadow-sm"
             >
-              <div className="text-surface-400">NEXT ENTRY [{nextProject.partNumber}] →</div>
-              <div className="text-white font-bold truncate text-sm">
+              <div className="text-surface-500 dark:text-surface-400">NEXT ENTRY [{nextProject.partNumber}] →</div>
+              <div className="text-black dark:text-white font-bold truncate text-sm">
                 {nextProject.title}
               </div>
             </Link>
