@@ -8,26 +8,23 @@ export interface NavItem {
   num: string;
   label: string;
   count?: number | string;
+  category?: string;
 }
 
 export const navItems: NavItem[] = [
-  { id: "projects", num: "01", label: "PROJECTS", count: "04" },
-  { id: "work", num: "02", label: "WORK", count: "03" },
-  { id: "skills", num: "03", label: "SKILLS", count: "04" },
-  { id: "notes", num: "04", label: "NOTES / EXP", count: "04" },
-  { id: "about", num: "05", label: "ABOUT" },
-  { id: "contact", num: "06", label: "CONTACT" },
+  { id: "projects", num: "01", label: "PROJECTS", count: "04", category: "CAD & MECHANISMS" },
+  { id: "work", num: "02", label: "WORK", count: "03", category: "ACADEMIC & LAB LOG" },
+  { id: "skills", num: "03", label: "SKILLS", count: "04", category: "TECHNICAL TAXONOMY" },
+  { id: "notes", num: "04", label: "NOTES / EXP", count: "04", category: "LAB OBSERVATIONS" },
+  { id: "about", num: "05", label: "ABOUT", category: "ENGINEERING ETHOS" },
+  { id: "contact", num: "06", label: "CONTACT", category: "DIRECT TERMINAL" },
 ];
 
 interface VerticalNavProps {
-  mode?: "inline" | "sticky";
   className?: string;
 }
 
-export const VerticalNav: React.FC<VerticalNavProps> = ({
-  mode = "inline",
-  className,
-}) => {
+export const VerticalNav: React.FC<VerticalNavProps> = ({ className }) => {
   const [activeSection, setActiveSection] = useState<string>("projects");
 
   useEffect(() => {
@@ -37,7 +34,7 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({
         el: document.getElementById(item.id),
       }));
 
-      const scrollPosition = window.scrollY + 200;
+      const scrollPosition = window.scrollY + 250;
 
       for (let i = sectionElements.length - 1; i >= 0; i--) {
         const item = sectionElements[i];
@@ -54,7 +51,7 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({
     window.addEventListener("scroll", handleScroll, { passive: true });
     handleScroll();
 
-    // Keyboard shortcut handler (1-6)
+    // Keyboard shortcuts (1-6)
     const handleKeyDown = (e: KeyboardEvent) => {
       if (
         e.target instanceof HTMLInputElement ||
@@ -98,20 +95,22 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({
       aria-label="Vertical Engineering Index Navigation"
       className={cn("w-full select-none", className)}
     >
-      <div className="flex flex-col space-y-1.5 sm:space-y-2">
-        {/* Index Control Panel Title */}
-        <div className="flex items-center justify-between pb-2 border-b border-surface-800 text-[11px] font-mono text-surface-400 uppercase tracking-widest px-1">
-          <span className="flex items-center space-x-1.5">
-            <span className="w-1.5 h-1.5 bg-surface-500 inline-block" />
-            <span>INDEX // CONTROL PANEL</span>
+      <div className="space-y-3">
+        {/* Index Control Panel Title Bar */}
+        <div className="flex items-center justify-between pb-3 border-b border-surface-800 text-[11px] font-mono text-surface-400 uppercase tracking-widest px-1">
+          <span className="flex items-center space-x-2">
+            <span className="w-1.5 h-1.5 bg-white inline-block" />
+            <span className="text-white font-semibold">
+              INDEX // CONTROL PANEL
+            </span>
           </span>
-          <span className="hidden sm:inline-block text-surface-400">
-            KEYS [1-6]
+          <span className="text-surface-400 font-mono text-[10px]">
+            KEYBOARD SHORTCUTS [1 - 6]
           </span>
         </div>
 
-        {/* Vertically Stacked Geometric Buttons */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-1 gap-1.5 sm:gap-2">
+        {/* Vertically Stacked High-Contrast Geometric Button Tabs */}
+        <div className="flex flex-col space-y-2">
           {navItems.map((item) => {
             const isActive = activeSection === item.id;
             return (
@@ -119,40 +118,59 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
                 className={cn(
-                  "group relative w-full flex items-center justify-between px-3 py-2.5 sm:px-4 sm:py-3 text-xs sm:text-sm font-mono tracking-wider transition-all duration-150 border text-left",
+                  "group relative w-full flex items-center justify-between px-4 py-3 sm:px-5 sm:py-3.5 text-xs sm:text-sm font-mono tracking-wider transition-all duration-150 border text-left cursor-pointer",
                   isActive
-                    ? "bg-white text-black border-white font-semibold shadow-sm"
-                    : "bg-surface-950/80 text-surface-300 border-surface-800 hover:border-surface-600 hover:text-white hover:bg-surface-900"
+                    ? "bg-white text-black border-white font-semibold shadow-md"
+                    : "bg-surface-950/80 text-surface-300 border-surface-800 hover:border-surface-500 hover:text-white hover:bg-surface-900"
                 )}
               >
-                {/* Left: [ 01 / LABEL ] */}
-                <div className="flex items-center space-x-2 truncate">
-                  <span
-                    className={cn(
-                      "text-[10px] sm:text-xs",
-                      isActive ? "text-black font-bold" : "text-surface-400 group-hover:text-surface-300"
-                    )}
-                  >
-                    [ {item.num} /
-                  </span>
-                  <span className="truncate">{item.label}</span>
-                  <span
-                    className={cn(
-                      "text-[10px] sm:text-xs",
-                      isActive ? "text-black font-bold" : "text-surface-400 group-hover:text-surface-300"
-                    )}
-                  >
-                    ]
-                  </span>
+                {/* Left side: [ 01 / SECTION TITLE ] + Subtitle */}
+                <div className="flex flex-col sm:flex-row sm:items-center space-y-0.5 sm:space-y-0 sm:space-x-4 truncate">
+                  <div className="flex items-center space-x-2 truncate">
+                    <span
+                      className={cn(
+                        "text-xs font-mono",
+                        isActive
+                          ? "text-black font-bold"
+                          : "text-surface-400 group-hover:text-surface-300"
+                      )}
+                    >
+                      [ {item.num} /
+                    </span>
+                    <span className="truncate font-semibold tracking-wider">
+                      {item.label}
+                    </span>
+                    <span
+                      className={cn(
+                        "text-xs font-mono",
+                        isActive
+                          ? "text-black font-bold"
+                          : "text-surface-400 group-hover:text-surface-300"
+                      )}
+                    >
+                      ]
+                    </span>
+                  </div>
+
+                  {item.category && (
+                    <span
+                      className={cn(
+                        "text-[10px] font-mono tracking-widest uppercase hidden md:inline",
+                        isActive ? "text-black/70" : "text-surface-400"
+                      )}
+                    >
+                      // {item.category}
+                    </span>
+                  )}
                 </div>
 
-                {/* Right: Active Status Indicator */}
-                <div className="flex items-center space-x-2 pl-2 flex-shrink-0">
+                {/* Right side: Count + Directional Arrow / Active Indicator */}
+                <div className="flex items-center space-x-3 pl-3 flex-shrink-0">
                   {item.count && (
                     <span
                       className={cn(
-                        "text-[10px] font-mono",
-                        isActive ? "text-black/60" : "text-surface-400"
+                        "text-[11px] font-mono",
+                        isActive ? "text-black/80 font-bold" : "text-surface-400"
                       )}
                     >
                       ({item.count})
@@ -160,10 +178,10 @@ export const VerticalNav: React.FC<VerticalNavProps> = ({
                   )}
                   <span
                     className={cn(
-                      "text-xs transition-transform duration-150",
+                      "text-xs sm:text-sm font-bold transition-transform duration-150",
                       isActive
-                        ? "text-black translate-x-0.5"
-                        : "text-surface-400 opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5"
+                        ? "text-black translate-x-1"
+                        : "text-surface-400 opacity-60 group-hover:opacity-100 group-hover:text-white group-hover:translate-x-1"
                     )}
                   >
                     {isActive ? "●" : "→"}

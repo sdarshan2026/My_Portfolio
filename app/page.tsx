@@ -39,10 +39,13 @@ export default async function HomePage() {
         {/* Landing Section (Asymmetric Editorial Hero + Portrait Placeholder) */}
         <HeroSection profile={profile} />
 
-        {/* The Vertical Button Navigation Index / Control Panel */}
-        <div className="my-12 sm:my-16 sticky top-16 z-30 bg-surface-950/95 backdrop-blur-md p-4 sm:p-6 border border-surface-800 shadow-2xl">
+        {/* The Vertical Button Navigation Index / Control Panel (In-Flow, Never Overlapping) */}
+        <section
+          id="index-control-panel"
+          className="my-12 sm:my-16 p-4 sm:p-6 lg:p-8 border border-surface-800 bg-surface-950/60"
+        >
           <VerticalNav />
-        </div>
+        </section>
 
         {/* 01 / Projects Archive (Most Important Section) */}
         <ProjectsSection projects={projects} />
