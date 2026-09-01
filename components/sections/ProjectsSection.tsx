@@ -14,11 +14,11 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
       <div className="flex flex-wrap items-center justify-between gap-2 pb-4 mb-8 border-b border-surface-200 dark:border-surface-800 font-mono">
         <div className="flex items-center space-x-3">
           <div className="w-3 h-3 bg-black dark:bg-white" />
-          <h2 className="text-xl sm:text-2xl font-bold text-black dark:text-white tracking-wider uppercase">
+          <h2 className="text-xl sm:text-2xl font-bold text-black dark:text-white tracking-wider uppercase font-ndot">
             01 / PROJECTS ARCHIVE
           </h2>
           <span className="text-surface-300 dark:text-surface-600">//</span>
-          <span className="text-xs text-surface-500 dark:text-surface-400">
+          <span className="text-xs text-surface-500 dark:text-surface-400 font-mono">
             TOTAL ENTRIES: ({projects.length.toString().padStart(2, "0")})
           </span>
         </div>

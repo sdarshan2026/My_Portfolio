@@ -16,11 +16,11 @@ export const Footer: React.FC = () => {
           <div className="md:col-span-2 space-y-3">
             <div className="flex items-center space-x-2">
               <div className="w-2.5 h-2.5 bg-black dark:bg-white" />
-              <span className="font-mono font-bold text-sm text-black dark:text-white tracking-widest uppercase">
+              <span className="font-ndot font-bold text-sm text-black dark:text-white tracking-widest uppercase">
                 DARSHAN S // ENGINEERING ARCHIVE
               </span>
             </div>
-            <p className="text-xs font-mono text-surface-600 dark:text-surface-400 max-w-md leading-relaxed">
+            <p className="text-xs font-sans text-surface-600 dark:text-surface-400 max-w-md leading-relaxed">
               A personal digital archive documenting mechanical design, CAD solid modeling, physical prototyping, test automation, and computational workflows.
             </p>
             <div className="flex items-center space-x-2 pt-2">
@@ -35,37 +35,37 @@ export const Footer: React.FC = () => {
 
           {/* Col 2: Index Shortcuts */}
           <div className="space-y-3">
-            <div className="text-xs font-mono text-surface-800 dark:text-surface-300 font-semibold tracking-wider uppercase">
+            <div className="text-xs font-ndot text-surface-800 dark:text-surface-300 font-bold tracking-wider uppercase">
               INDEX // SECTIONS
             </div>
-            <ul className="space-y-1.5 text-xs font-mono text-surface-600 dark:text-surface-400">
+            <ul className="space-y-1.5 text-xs font-sans text-surface-600 dark:text-surface-400">
               <li>
-                <Link href="/#projects" className="hover:text-black dark:hover:text-white transition-colors">
+                <Link href="/#projects" className="hover:text-black dark:hover:text-white transition-colors font-medium">
                   [ 01 / PROJECTS ]
                 </Link>
               </li>
               <li>
-                <Link href="/#work" className="hover:text-black dark:hover:text-white transition-colors">
+                <Link href="/#work" className="hover:text-black dark:hover:text-white transition-colors font-medium">
                   [ 02 / WORK ]
                 </Link>
               </li>
               <li>
-                <Link href="/#skills" className="hover:text-black dark:hover:text-white transition-colors">
+                <Link href="/#skills" className="hover:text-black dark:hover:text-white transition-colors font-medium">
                   [ 03 / SKILLS ]
                 </Link>
               </li>
               <li>
-                <Link href="/#notes" className="hover:text-black dark:hover:text-white transition-colors">
+                <Link href="/#notes" className="hover:text-black dark:hover:text-white transition-colors font-medium">
                   [ 04 / NOTES / EXPERIMENTS ]
                 </Link>
               </li>
               <li>
-                <Link href="/#about" className="hover:text-black dark:hover:text-white transition-colors">
+                <Link href="/#about" className="hover:text-black dark:hover:text-white transition-colors font-medium">
                   [ 05 / ABOUT ]
                 </Link>
               </li>
               <li>
-                <Link href="/#contact" className="hover:text-black dark:hover:text-white transition-colors">
+                <Link href="/#contact" className="hover:text-black dark:hover:text-white transition-colors font-medium">
                   [ 06 / CONTACT ]
                 </Link>
               </li>
@@ -73,8 +73,8 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Col 3: Technical Specifications */}
-          <div className="space-y-3 font-mono text-xs text-surface-600 dark:text-surface-400">
-            <div className="text-xs text-surface-800 dark:text-surface-300 font-semibold tracking-wider uppercase">
+          <div className="space-y-3 font-sans text-xs text-surface-600 dark:text-surface-400">
+            <div className="text-xs text-surface-800 dark:text-surface-300 font-bold font-ndot tracking-wider uppercase">
               ARCHIVE_METADATA
             </div>
             <div className="space-y-1">
@@ -82,13 +82,13 @@ export const Footer: React.FC = () => {
               <div>STACK: NEXT.JS 14 / TYPESCRIPT</div>
               <div>STYLING: MONOCHROME TAILWIND</div>
               <div>SOURCE: CONTENT/MARKDOWN</div>
-              <div className="text-surface-700 dark:text-surface-300 pt-1">BUILD: STATICALLY COMPILED</div>
+              <div className="text-surface-700 dark:text-surface-300 pt-1 font-medium">BUILD: STATICALLY COMPILED</div>
             </div>
           </div>
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col sm:flex-row items-center justify-between pt-6 text-[11px] font-mono text-surface-500 dark:text-surface-400 gap-4">
+        <div className="flex flex-col sm:flex-row items-center justify-between pt-6 text-[11px] font-sans text-surface-500 dark:text-surface-400 gap-4">
           <div className="flex items-center space-x-2">
             <Crosshair size={10} className="text-surface-400 dark:text-surface-500" />
             <span>
@@ -104,7 +104,7 @@ export const Footer: React.FC = () => {
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }
               }}
-              className="hover:text-black dark:hover:text-white transition-colors flex items-center space-x-1 font-mono text-xs"
+              className="hover:text-black dark:hover:text-white transition-colors flex items-center space-x-1 font-sans text-xs font-medium"
             >
               <span>TOP</span>
               <span>↑</span>

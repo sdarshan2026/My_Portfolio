@@ -18,11 +18,11 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
       <div className="flex flex-wrap items-center justify-between gap-2 pb-4 mb-6 border-b border-surface-200 dark:border-surface-800/80 font-mono text-xs text-surface-500 dark:text-surface-400">
         <div className="flex items-center space-x-3">
           <Crosshair size={10} className="text-surface-400 dark:text-surface-500" />
-          <span className="text-black dark:text-white font-bold tracking-widest text-sm">
+          <span className="text-black dark:text-white font-bold tracking-widest text-sm font-ndot">
             {project.partNumber}
           </span>
           <span className="text-surface-300 dark:text-surface-600">//</span>
-          <span className="tracking-wider uppercase text-surface-700 dark:text-surface-300">
+          <span className="tracking-wider uppercase text-surface-700 dark:text-surface-300 font-mono">
             {project.category}
           </span>
         </div>
@@ -40,7 +40,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
         {/* Left Column: Title, Tools, Summary, Specs (5 cols) */}
         <div className="lg:col-span-5 space-y-4">
-          <h3 className="text-2xl sm:text-3xl font-bold text-black dark:text-white tracking-tight leading-snug">
+          <h3 className="text-2xl sm:text-3xl font-bold text-black dark:text-white tracking-tight leading-snug font-ndot">
             <Link
               href={`/projects/${project.slug}`}
               className="hover:underline underline-offset-4"
@@ -66,7 +66,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
           {/* Quick Specifications Highlights */}
           {project.specifications && project.specifications.length > 0 && (
             <div className="pt-2 border-t border-surface-200 dark:border-surface-800/60 font-mono text-xs">
-              <div className="text-[10px] text-surface-500 dark:text-surface-400 uppercase tracking-widest mb-1.5">
+              <div className="text-[10px] text-surface-500 dark:text-surface-400 uppercase tracking-widest mb-1.5 font-ndot">
                 KEY SPECIFICATIONS
               </div>
               <div className="grid grid-cols-2 gap-x-2 gap-y-1 text-surface-700 dark:text-surface-300">

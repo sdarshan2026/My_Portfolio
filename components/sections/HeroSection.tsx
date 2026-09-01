@@ -47,7 +47,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ profile }) => {
                 FIG. 01 // PRINCIPAL IDENTIFIER
               </TechLabel>
             </div>
-            <h1 className="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-black dark:text-white uppercase font-sans leading-none">
+            <h1 className="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-black dark:text-white uppercase font-ndot leading-none">
               DARSHAN S
             </h1>
             <p className="font-mono text-sm sm:text-base text-surface-700 dark:text-surface-300 tracking-wider uppercase font-medium pt-1">
@@ -159,7 +159,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ profile }) => {
               {/* Subtle bottom gradient and tech stamp */}
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black via-black/60 to-transparent p-3 pt-8 font-mono text-[10px] text-surface-300 flex justify-between items-end">
                 <div>
-                  <div className="text-white font-semibold tracking-wider">
+                  <div className="text-white font-semibold font-ndot tracking-wider">
                     DARSHAN S
                   </div>
                   <div className="text-surface-300 text-[9px]">

@@ -2,9 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { TechLabel } from "../ui/TechLabel";
-import { Crosshair } from "../ui/Crosshair";
 import { ThemeToggle } from "../ui/ThemeToggle";
+import { Crosshair } from "../ui/Crosshair";
 
 interface HeaderProps {
   systemVersion?: string;
@@ -12,7 +11,7 @@ interface HeaderProps {
 }
 
 export const Header: React.FC<HeaderProps> = ({
-  systemVersion = "ARCHIVE_V2.6",
+  systemVersion = "SYS_VER: 2026.1",
   coordinates = "12.9716° N, 77.5946° E",
 }) => {
   const [time, setTime] = useState<string>("");
@@ -20,8 +19,14 @@ export const Header: React.FC<HeaderProps> = ({
   useEffect(() => {
     const updateTime = () => {
       const now = new Date();
-      const utc = now.toISOString().slice(11, 19) + " UTC";
-      setTime(utc);
+      setTime(
+        now.toLocaleTimeString("en-US", {
+          hour12: false,
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+        }) + " IST"
+      );
     };
     updateTime();
     const interval = setInterval(updateTime, 1000);
@@ -30,56 +35,39 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="sticky top-0 z-40 w-full bg-white/90 dark:bg-surface-950/90 backdrop-blur-md border-b border-surface-200 dark:border-surface-800/80 transition-colors duration-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-14">
-          {/* Left: Brand / Mechanical Identifier */}
-          <div className="flex items-center space-x-3">
-            <Link
-              href="/"
-              className="group flex items-center space-x-2.5 focus:outline-none"
-            >
-              <div className="w-3 h-3 bg-black dark:bg-white group-hover:opacity-70 transition-opacity" />
-              <span className="font-mono font-bold text-sm tracking-widest text-black dark:text-white uppercase">
-                DARSHAN S
-              </span>
-              <span className="hidden sm:inline-block text-surface-400 dark:text-surface-600 font-mono text-xs">
-                //
-              </span>
-              <span className="hidden sm:inline-block font-mono text-xs text-surface-600 dark:text-surface-400 uppercase tracking-wider">
-                MECHANICAL ENG
-              </span>
-            </Link>
-          </div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between font-mono text-xs">
+        {/* Left: Brand / System Status */}
+        <div className="flex items-center space-x-3">
+          <Link href="/" className="flex items-center space-x-2 group">
+            <div className="w-2.5 h-2.5 bg-black dark:bg-white group-hover:scale-110 transition-transform" />
+            <span className="font-ndot font-bold text-sm sm:text-base tracking-widest text-black dark:text-white uppercase">
+              DARSHAN S
+            </span>
+          </Link>
+          <span className="text-surface-300 dark:text-surface-700 hidden sm:inline">|</span>
+          <span className="text-surface-500 dark:text-surface-400 hidden md:inline text-[11px]">
+            MECHANICAL ARCHIVE
+          </span>
+        </div>
 
-          {/* Center: Live Coordinates & Micro-Metadata (Hidden on mobile) */}
-          <div className="hidden md:flex items-center space-x-4 text-xs font-mono text-surface-500 dark:text-surface-400">
-            {coordinates && (
-              <>
-                <div className="flex items-center space-x-1.5">
-                  <Crosshair size={10} className="text-surface-400 dark:text-surface-500" />
-                  <span className="tracking-wider">{coordinates}</span>
-                </div>
-                <span className="text-surface-300 dark:text-surface-700">|</span>
-              </>
-            )}
-            <div className="flex items-center space-x-1.5">
-              <span className="w-1.5 h-1.5 bg-emerald-500 rounded-none inline-block animate-pulse" />
-              <span className="text-surface-700 dark:text-surface-300 tracking-wider">SYS_OK</span>
-            </div>
+        {/* Center: Live Time / Coordinates */}
+        <div className="hidden lg:flex items-center space-x-4 text-surface-500 dark:text-surface-400 text-[11px]">
+          <div className="flex items-center space-x-1.5">
+            <Crosshair size={10} className="text-surface-400 dark:text-surface-500" />
+            <span>{coordinates}</span>
           </div>
+          <span className="text-surface-300 dark:text-surface-700">|</span>
+          <div className="text-black dark:text-white font-medium font-mono">
+            {time || "00:00:00 IST"}
+          </div>
+        </div>
 
-          {/* Right: Theme Toggle & Live Clock */}
-          <div className="flex items-center space-x-3 font-mono">
-            {time && (
-              <span className="hidden lg:inline-block text-xs text-surface-500 dark:text-surface-400 tracking-wider">
-                {time}
-              </span>
-            )}
-            <ThemeToggle />
-            <TechLabel variant="bordered" size="xs" className="hidden sm:inline-flex">
-              {systemVersion}
-            </TechLabel>
-          </div>
+        {/* Right: Theme Toggle & Metadata */}
+        <div className="flex items-center space-x-3">
+          <span className="text-surface-500 dark:text-surface-400 hidden xl:inline text-[11px]">
+            {systemVersion}
+          </span>
+          <ThemeToggle />
         </div>
       </div>
     </header>

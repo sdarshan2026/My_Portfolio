@@ -73,7 +73,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-surface-200 dark:border-surface-800 font-mono text-xs text-surface-500 dark:text-surface-400">
             <div className="flex items-center space-x-3">
               <Crosshair size={10} className="text-surface-400 dark:text-surface-500" />
-              <span className="text-black dark:text-white font-bold tracking-widest text-sm sm:text-base">
+              <span className="text-black dark:text-white font-bold tracking-widest text-sm sm:text-base font-ndot">
                 {project.partNumber}
               </span>
               <span className="text-surface-300 dark:text-surface-600">//</span>
@@ -93,7 +93,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
           {/* Title & Tagline */}
           <div className="space-y-2">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-black dark:text-white font-sans">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-black dark:text-white font-ndot">
               {project.title}
             </h1>
           </div>
@@ -161,7 +161,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         {/* Action Bar (GitHub / CAD Repository) */}
         <div className="border border-surface-300 dark:border-surface-800 bg-white dark:bg-surface-950 p-6 flex flex-col sm:flex-row items-center justify-between gap-4 mb-12 font-mono shadow-sm">
           <div className="text-xs text-surface-600 dark:text-surface-400">
-            <span className="text-black dark:text-white font-semibold block mb-0.5">
+            <span className="text-black dark:text-white font-semibold block mb-0.5 font-ndot">
               SOURCE ARTIFACTS & CAD REPOSITORY
             </span>
             <span>Review 3D solid STEP files, engineering drawings & scripts.</span>
@@ -199,8 +199,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               href={`/projects/${prevProject.slug}`}
               className="border border-surface-300 dark:border-surface-800 p-4 hover:border-black dark:hover:border-surface-600 bg-white dark:bg-surface-950/60 transition-colors space-y-1 block shadow-sm"
             >
-              <div className="text-surface-500 dark:text-surface-400">← PREVIOUS ENTRY [{prevProject.partNumber}]</div>
-              <div className="text-black dark:text-white font-bold truncate text-sm">
+              <div className="text-surface-500 dark:text-surface-400 font-ndot">← PREVIOUS ENTRY [{prevProject.partNumber}]</div>
+              <div className="text-black dark:text-white font-bold truncate text-sm font-ndot">
                 {prevProject.title}
               </div>
             </Link>
@@ -213,8 +213,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               href={`/projects/${nextProject.slug}`}
               className="border border-surface-300 dark:border-surface-800 p-4 hover:border-black dark:hover:border-surface-600 bg-white dark:bg-surface-950/60 transition-colors space-y-1 block sm:text-right shadow-sm"
             >
-              <div className="text-surface-500 dark:text-surface-400">NEXT ENTRY [{nextProject.partNumber}] →</div>
-              <div className="text-black dark:text-white font-bold truncate text-sm">
+              <div className="text-surface-500 dark:text-surface-400 font-ndot">NEXT ENTRY [{nextProject.partNumber}] →</div>
+              <div className="text-black dark:text-white font-bold truncate text-sm font-ndot">
                 {nextProject.title}
               </div>
             </Link>

@@ -34,7 +34,7 @@ export const TechLabel: React.FC<TechLabelProps> = ({
   return (
     <span
       className={cn(
-        "inline-flex items-center font-mono uppercase select-none transition-colors duration-150",
+        "inline-flex items-center font-sans uppercase select-none transition-colors duration-150 font-medium",
         sizeClasses[size],
         variantClasses[variant],
         className

@@ -32,9 +32,9 @@ export const MonoButton = React.forwardRef<HTMLButtonElement, MonoButtonProps>(
     ref
   ) => {
     const sizeClasses = {
-      sm: "text-xs px-2.5 py-1.5 font-mono tracking-wider",
-      md: "text-xs sm:text-sm px-3.5 py-2 font-mono tracking-wider",
-      lg: "text-sm px-5 py-3 font-mono tracking-widest",
+      sm: "text-xs px-2.5 py-1.5 font-sans tracking-wider font-medium",
+      md: "text-xs sm:text-sm px-3.5 py-2 font-sans tracking-wider font-medium",
+      lg: "text-sm px-5 py-3 font-sans tracking-widest font-semibold",
     };
 
     const variantClasses = {

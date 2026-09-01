@@ -14,11 +14,11 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ skills }) => {
       <div className="flex flex-wrap items-center justify-between gap-2 pb-4 mb-8 border-b border-surface-200 dark:border-surface-800 font-mono">
         <div className="flex items-center space-x-3">
           <div className="w-3 h-3 bg-black dark:bg-white" />
-          <h2 className="text-xl sm:text-2xl font-bold text-black dark:text-white tracking-wider uppercase">
+          <h2 className="text-xl sm:text-2xl font-bold text-black dark:text-white tracking-wider uppercase font-ndot">
             03 / TECHNICAL SKILLS & TAXONOMY
           </h2>
           <span className="text-surface-300 dark:text-surface-600">//</span>
-          <span className="text-xs text-surface-500 dark:text-surface-400">
+          <span className="text-xs text-surface-500 dark:text-surface-400 font-mono">
             DISCIPLINE MATRIX
           </span>
         </div>
@@ -41,7 +41,7 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ skills }) => {
                 <Crosshair size={8} className="text-surface-400 dark:text-surface-500" />
                 <span>TAXONOMY_VECTOR // {category.id}</span>
               </div>
-              <h3 className="text-lg sm:text-xl font-bold text-black dark:text-white tracking-wider font-mono uppercase">
+              <h3 className="text-lg sm:text-xl font-bold text-black dark:text-white tracking-wider font-ndot uppercase">
                 {category.category}
               </h3>
               <p className="text-xs font-mono text-surface-600 dark:text-surface-400 leading-relaxed">
@@ -57,10 +57,10 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ skills }) => {
                   className="flex items-baseline justify-between font-mono text-xs sm:text-sm text-surface-800 dark:text-surface-200 border-b border-surface-200 dark:border-surface-900 pb-1.5 hover:text-black dark:hover:text-white transition-colors"
                 >
                   <span className="flex items-center space-x-2">
-                    <span className="text-surface-400 dark:text-surface-500 text-xs">{(index + 1).toString().padStart(2, "0")}.</span>
+                    <span className="text-surface-400 dark:text-surface-500 text-xs font-mono">{(index + 1).toString().padStart(2, "0")}.</span>
                     <span className="tracking-wide">{skill}</span>
                   </span>
-                  <span className="text-[10px] text-surface-400 dark:text-surface-500 uppercase tracking-widest hidden sm:inline">
+                  <span className="text-[10px] text-surface-400 dark:text-surface-500 uppercase tracking-widest hidden sm:inline font-mono">
                     PRACTICED
                   </span>
                 </li>

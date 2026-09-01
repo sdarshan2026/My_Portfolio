@@ -1,200 +1,103 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { cn } from "@/lib/utils";
+import { Crosshair } from "../ui/Crosshair";
 
-export interface NavItem {
+interface NavItem {
   id: string;
-  num: string;
+  number: string;
   label: string;
-  count?: number | string;
-  category?: string;
+  href: string;
 }
 
-export const navItems: NavItem[] = [
-  { id: "projects", num: "01", label: "PROJECTS", count: "04", category: "CAD & MECHANISMS" },
-  { id: "work", num: "02", label: "WORK", count: "03", category: "ACADEMIC & LAB LOG" },
-  { id: "skills", num: "03", label: "SKILLS", count: "04", category: "TECHNICAL TAXONOMY" },
-  { id: "notes", num: "04", label: "NOTES / EXP", count: "04", category: "LAB OBSERVATIONS" },
-  { id: "about", num: "05", label: "ABOUT", category: "ENGINEERING ETHOS" },
-  { id: "contact", num: "06", label: "CONTACT", category: "DIRECT TERMINAL" },
+const navItems: NavItem[] = [
+  { id: "projects", number: "01", label: "PROJECTS ARCHIVE", href: "#projects" },
+  { id: "work", number: "02", label: "WORK & EXPERIENCE", href: "#work" },
+  { id: "skills", number: "03", label: "TECHNICAL SKILLS", href: "#skills" },
+  { id: "notes", number: "04", label: "NOTES & LAB LOGS", href: "#notes" },
+  { id: "about", number: "05", label: "ABOUT & ETHOS", href: "#about" },
+  { id: "contact", number: "06", label: "CONTACT TERMINAL", href: "#contact" },
 ];
 
-interface VerticalNavProps {
-  className?: string;
-}
-
-export const VerticalNav: React.FC<VerticalNavProps> = ({ className }) => {
-  const [activeSection, setActiveSection] = useState<string>("projects");
+export const VerticalNav: React.FC = () => {
+  const [activeId, setActiveId] = useState<string>("projects");
 
   useEffect(() => {
     const handleScroll = () => {
-      const sectionElements = navItems.map((item) => ({
-        id: item.id,
-        el: document.getElementById(item.id),
-      }));
-
-      const scrollPosition = window.scrollY + 250;
-
-      for (let i = sectionElements.length - 1; i >= 0; i--) {
-        const item = sectionElements[i];
-        if (item.el) {
-          const top = item.el.offsetTop;
-          if (scrollPosition >= top) {
-            setActiveSection(item.id);
+      const scrollPosition = window.scrollY + 200;
+      for (const item of navItems) {
+        const element = document.getElementById(item.id);
+        if (element) {
+          const top = element.offsetTop;
+          const height = element.offsetHeight;
+          if (scrollPosition >= top && scrollPosition < top + height) {
+            setActiveId(item.id);
             break;
           }
         }
       }
     };
 
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    handleScroll();
-
-    // Keyboard shortcuts (1-6)
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (
-        e.target instanceof HTMLInputElement ||
-        e.target instanceof HTMLTextAreaElement
-      ) {
-        return;
-      }
-      const num = parseInt(e.key);
-      if (num >= 1 && num <= navItems.length) {
-        const targetItem = navItems[num - 1];
-        if (targetItem) {
-          scrollToSection(targetItem.id);
-        }
-      }
-    };
-
-    window.addEventListener("keydown", handleKeyDown);
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-      window.removeEventListener("keydown", handleKeyDown);
-    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const scrollToSection = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) {
-      const headerOffset = 70;
-      const elementPosition = el.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: "smooth",
-      });
-      setActiveSection(id);
+  const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    e.preventDefault();
+    const targetId = href.replace("#", "");
+    const element = document.getElementById(targetId);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
     }
   };
 
   return (
-    <nav
-      aria-label="Vertical Engineering Index Navigation"
-      className={cn("w-full select-none", className)}
-    >
-      <div className="space-y-3">
-        {/* Index Control Panel Title Bar */}
-        <div className="flex items-center justify-between pb-3 border-b border-surface-200 dark:border-surface-800 text-[11px] font-mono text-surface-500 dark:text-surface-400 uppercase tracking-widest px-1">
-          <span className="flex items-center space-x-2">
-            <span className="w-1.5 h-1.5 bg-black dark:bg-white inline-block" />
-            <span className="text-black dark:text-white font-semibold">
-              INDEX // CONTROL PANEL
-            </span>
-          </span>
-          <span className="text-surface-500 dark:text-surface-400 font-mono text-[10px]">
-            KEYBOARD SHORTCUTS [1 - 6]
+    <nav className="w-full space-y-4">
+      {/* Index Navigation Header */}
+      <div className="flex items-center justify-between pb-3 border-b border-surface-200 dark:border-surface-800 text-xs font-mono text-surface-500 dark:text-surface-400">
+        <div className="flex items-center space-x-2">
+          <Crosshair size={8} className="text-surface-400 dark:text-surface-500" />
+          <span className="font-bold text-black dark:text-white uppercase tracking-widest font-ndot">
+            INDEX // CONTROL PANEL
           </span>
         </div>
+        <span className="text-[10px] uppercase tracking-wider hidden sm:inline">
+          NATURAL FLOW // 06 SECTIONS
+        </span>
+      </div>
 
-        {/* Vertically Stacked High-Contrast Geometric Button Tabs */}
-        <div className="flex flex-col space-y-2">
-          {navItems.map((item) => {
-            const isActive = activeSection === item.id;
-            return (
-              <button
-                key={item.id}
-                onClick={() => scrollToSection(item.id)}
-                className={cn(
-                  "group relative w-full flex items-center justify-between px-4 py-3 sm:px-5 sm:py-3.5 text-xs sm:text-sm font-mono tracking-wider transition-all duration-150 border text-left cursor-pointer",
+      {/* Grid of Section Navigation Buttons */}
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-3">
+        {navItems.map((item) => {
+          const isActive = activeId === item.id;
+          return (
+            <a
+              key={item.id}
+              href={item.href}
+              onClick={(e) => scrollToSection(e, item.href)}
+              className={`
+                group border p-3 flex flex-col justify-between transition-colors duration-150 font-mono text-xs
+                ${
                   isActive
-                    ? "bg-black dark:bg-white text-white dark:text-black border-black dark:border-white font-semibold shadow-md"
-                    : "bg-white dark:bg-surface-950/80 text-surface-800 dark:text-surface-300 border-surface-300 dark:border-surface-800 hover:border-black dark:hover:border-surface-500 hover:text-black dark:hover:text-white hover:bg-surface-50 dark:hover:bg-surface-900"
-                )}
-              >
-                {/* Left side: [ 01 / SECTION TITLE ] + Subtitle */}
-                <div className="flex flex-col sm:flex-row sm:items-center space-y-0.5 sm:space-y-0 sm:space-x-4 truncate">
-                  <div className="flex items-center space-x-2 truncate">
-                    <span
-                      className={cn(
-                        "text-xs font-mono",
-                        isActive
-                          ? "text-white dark:text-black font-bold"
-                          : "text-surface-400 dark:text-surface-500 group-hover:text-black dark:group-hover:text-surface-300"
-                      )}
-                    >
-                      [ {item.num} /
-                    </span>
-                    <span className="truncate font-semibold tracking-wider">
-                      {item.label}
-                    </span>
-                    <span
-                      className={cn(
-                        "text-xs font-mono",
-                        isActive
-                          ? "text-white dark:text-black font-bold"
-                          : "text-surface-400 dark:text-surface-500 group-hover:text-black dark:group-hover:text-surface-300"
-                      )}
-                    >
-                      ]
-                    </span>
-                  </div>
-
-                  {item.category && (
-                    <span
-                      className={cn(
-                        "text-[10px] font-mono tracking-widest uppercase hidden md:inline",
-                        isActive
-                          ? "text-white/70 dark:text-black/70"
-                          : "text-surface-500 dark:text-surface-400"
-                      )}
-                    >
-                      // {item.category}
-                    </span>
-                  )}
-                </div>
-
-                {/* Right side: Count + Directional Arrow / Active Indicator */}
-                <div className="flex items-center space-x-3 pl-3 flex-shrink-0">
-                  {item.count && (
-                    <span
-                      className={cn(
-                        "text-[11px] font-mono",
-                        isActive
-                          ? "text-white/80 dark:text-black/80 font-bold"
-                          : "text-surface-500 dark:text-surface-400"
-                      )}
-                    >
-                      ({item.count})
-                    </span>
-                  )}
-                  <span
-                    className={cn(
-                      "text-xs sm:text-sm font-bold transition-transform duration-150",
-                      isActive
-                        ? "text-white dark:text-black translate-x-1"
-                        : "text-surface-400 dark:text-surface-500 opacity-60 group-hover:opacity-100 group-hover:text-black dark:group-hover:text-white group-hover:translate-x-1"
-                    )}
-                  >
-                    {isActive ? "●" : "→"}
-                  </span>
-                </div>
-              </button>
-            );
-          })}
-        </div>
+                    ? "bg-black text-white dark:bg-white dark:text-black border-black dark:border-white shadow-sm"
+                    : "bg-surface-50 dark:bg-surface-900/40 text-surface-800 dark:text-surface-200 border-surface-200 dark:border-surface-800 hover:border-black dark:hover:border-surface-500 hover:bg-white dark:hover:bg-surface-900"
+                }
+              `}
+            >
+              <div className="flex items-center justify-between w-full mb-2">
+                <span className={`text-[10px] font-bold font-ndot ${isActive ? "text-surface-300 dark:text-surface-700" : "text-surface-500 dark:text-surface-400"}`}>
+                  [{item.number}]
+                </span>
+                <span className={`text-[10px] transition-transform group-hover:translate-x-0.5 ${isActive ? "text-white dark:text-black" : "text-surface-400 dark:text-surface-500"}`}>
+                  →
+                </span>
+              </div>
+              <span className="font-semibold tracking-wider text-[11px] truncate uppercase font-ndot">
+                {item.label}
+              </span>
+            </a>
+          );
+        })}
       </div>
     </nav>
   );

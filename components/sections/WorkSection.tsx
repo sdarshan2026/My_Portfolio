@@ -14,11 +14,11 @@ export const WorkSection: React.FC<WorkSectionProps> = ({ work }) => {
       <div className="flex flex-wrap items-center justify-between gap-2 pb-4 mb-8 border-b border-surface-200 dark:border-surface-800 font-mono">
         <div className="flex items-center space-x-3">
           <div className="w-3 h-3 bg-black dark:bg-white" />
-          <h2 className="text-xl sm:text-2xl font-bold text-black dark:text-white tracking-wider uppercase">
+          <h2 className="text-xl sm:text-2xl font-bold text-black dark:text-white tracking-wider uppercase font-ndot">
             02 / WORK & EXPERIENCE
           </h2>
           <span className="text-surface-300 dark:text-surface-600">//</span>
-          <span className="text-xs text-surface-500 dark:text-surface-400">
+          <span className="text-xs text-surface-500 dark:text-surface-400 font-mono">
             CHRONOLOGICAL LOG
           </span>
         </div>
@@ -39,7 +39,7 @@ export const WorkSection: React.FC<WorkSectionProps> = ({ work }) => {
             <div className="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-surface-200 dark:border-surface-800/60 font-mono text-xs">
               <div className="flex items-center space-x-3">
                 <Crosshair size={8} className="text-surface-400 dark:text-surface-500" />
-                <span className="text-black dark:text-white font-bold tracking-wider">
+                <span className="text-black dark:text-white font-bold tracking-wider font-ndot">
                   {item.id}
                 </span>
                 <span className="text-surface-300 dark:text-surface-600">|</span>
