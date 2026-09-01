@@ -40,7 +40,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ profile }) => {
           </p>
           <div className="pt-2">
             <TechLabel variant="dim" size="xs">
-              BASE LOCATION: {profile.location} ({profile.coordinates})
+              BASE LOCATION: {profile.location} {profile.coordinates ? `(${profile.coordinates})` : ""}
             </TechLabel>
           </div>
         </div>
@@ -83,7 +83,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ profile }) => {
                   LINKEDIN NETWORK
                 </div>
                 <div className="text-black dark:text-white font-medium text-xs sm:text-sm">
-                  linkedin.com/in/darshan-engineering
+                  {profile.contact.linkedin.replace(/^https?:\/\//, "")}
                 </div>
               </div>
               <MonoButton
@@ -104,7 +104,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ profile }) => {
                   GITHUB REPOSITORY
                 </div>
                 <div className="text-black dark:text-white font-medium text-xs sm:text-sm">
-                  github.com/darshan-engineering
+                  {profile.contact.github.replace(/^https?:\/\//, "")}
                 </div>
               </div>
               <MonoButton

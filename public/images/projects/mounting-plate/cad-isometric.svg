@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" fill="none">
+  <rect width="1000" height="650" fill="#09090b" />
+  
+  <defs>
+    <pattern id="mpgrid2" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#18181b" stroke-width="0.8" />
+    </pattern>
+  </defs>
+  <rect width="1000" height="650" fill="url(#mpgrid2)" />
+  <rect x="25" y="25" width="950" height="600" stroke="#27272a" stroke-width="1" fill="none" />
+
+  <text x="45" y="55" font-family="monospace" font-size="13" fill="#a1a1aa" font-weight="600" letter-spacing="2">PROJECT 002 // 4-HOLE BASE MOUNTING PLATE</text>
+  <text x="45" y="75" font-family="monospace" font-size="11" fill="#71717a" letter-spacing="1.5">SOLID CAD MODEL // 120 × 80 × 10 mm // 4× Ø8.00 HOLES // 4× R5.00 FILLET CORNERS</text>
+  <text x="955" y="55" text-anchor="end" font-family="monospace" font-size="12" fill="#71717a" letter-spacing="2">PITCH: 60 × 40 mm</text>
+
+  <!-- 3D Isometric Mounting Plate -->
+  <g transform="translate(260, 160)">
+    <!-- Top Face Isometric Projection with Rounded Corners -->
+    <path d="M 80 180 L 380 180 L 520 80 L 220 80 Z" fill="#18181b" stroke="#ffffff" stroke-width="2" />
+    
+    <!-- Front Face Extrusion -->
+    <path d="M 80 180 L 80 215 L 380 215 L 380 180 Z" fill="#121214" stroke="#ffffff" stroke-width="2" />
+    
+    <!-- Right Side Face Extrusion -->
+    <path d="M 380 180 L 520 80 L 520 115 L 380 215 Z" fill="#27272a" stroke="#ffffff" stroke-width="2" />
+
+    <!-- 4× Holes (Isometric Ellipses) -->
+    <!-- Hole 1: Top Left -->
+    <ellipse cx="220" cy="115" rx="14" ry="8" fill="#09090b" stroke="#ffffff" stroke-width="1.8" />
+    
+    <!-- Hole 2: Top Right -->
+    <ellipse cx="380" cy="115" rx="14" ry="8" fill="#09090b" stroke="#ffffff" stroke-width="1.8" />
+
+    <!-- Hole 3: Bottom Left -->
+    <ellipse cx="180" cy="150" rx="14" ry="8" fill="#09090b" stroke="#ffffff" stroke-width="1.8" />
+
+    <!-- Hole 4: Bottom Right -->
+    <ellipse cx="340" cy="150" rx="14" ry="8" fill="#09090b" stroke="#ffffff" stroke-width="1.8" />
+
+    <!-- Pitch Dimension Callout Overlay -->
+    <line x1="180" y1="150" x2="340" y2="150" stroke="#a1a1aa" stroke-width="1" stroke-dasharray="3 2" />
+    <text x="260" y="145" font-family="monospace" font-size="11" fill="#ffffff" text-anchor="middle">PITCH X = 60.00 mm</text>
+
+    <line x1="380" y1="115" x2="340" y2="150" stroke="#a1a1aa" stroke-width="1" stroke-dasharray="3 2" />
+    <text x="385" y="140" font-family="monospace" font-size="11" fill="#ffffff">PITCH Y = 40.00 mm</text>
+  </g>
+
+  <text x="45" y="605" font-family="monospace" font-size="11" fill="#71717a">MATERIAL: AL 6061-T6 / STEEL // CNC MILLING / WATERJET FLAT PROFILE // THICKNESS: 10.0 mm</text>
+</svg>

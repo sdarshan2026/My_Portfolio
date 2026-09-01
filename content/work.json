@@ -1,46 +1,32 @@
 [
   {
     "id": "WORK_001",
-    "period": "2023 — PRESENT",
+    "period": "2026 — PRESENT",
     "role": "Mechanical Engineering Undergraduate",
-    "organization": "Engineering Institution // Academic Archive",
-    "location": "Bengaluru, India",
+    "organization": "SNS Institutions",
+    "location": "Coimbatore, Tamil Nadu",
     "type": "ACADEMIC & LABORATORY",
     "description": "Engaged in core coursework including Strength of Materials, Kinematics & Dynamics of Machines, Fluid Mechanics, Thermodynamics, and Manufacturing Technology. Hands-on laboratory practice in machine shop tooling, metrology, and materials testing.",
     "highlights": [
-      "Completed engineering drawing coursework adhering strictly to standard drafting conventions (first-angle & third-angle projections).",
-      "Conducted physical tensile, hardness, and impact tests on various alloy specimens in the materials testing laboratory.",
-      "Developed parametric CAD models and conducted stress analyses for machine component design assignments."
+      "Completed engineering drawing coursework adhering strictly to standard drafting conventions (first-angle & third-angle orthographic projections).",
+      "Conducted physical metrology and tolerance verification using vernier calipers, micrometers, and dial gauges.",
+      "Developed parametric CAD solid models and generated production-ready 2D technical drawings for mechanical components."
     ],
-    "tools": ["FreeCAD", "AutoCAD", "SolidWorks", "Python", "Engineering Graphics"]
+    "tools": ["FreeCAD", "Python", "Engineering Graphics"]
   },
   {
     "id": "WORK_002",
-    "period": "2024 — PRESENT",
-    "role": "Independent CAD & Mechanism Prototyping",
-    "organization": "Self-Directed Engineering Projects",
-    "location": "Personal Lab",
-    "type": "EXPERIMENTAL BUILDS",
-    "description": "Designing, 3D printing, and testing mechanical mechanisms, gear trains, and custom mounting hardware. Documenting CAD assemblies, stress calculations, and tolerance fits (ISO 286).",
+    "period": "2026 // 3 MONTHS",
+    "role": "Mechanic",
+    "organization": "SVA Motors",
+    "location": "Coimbatore, Tamil Nadu",
+    "type": "HANDS-ON / FIELD",
+    "description": "Worked as a mechanic at SVA Motors, a commercial vehicle garage, gaining practical hands-on exposure to real-world vehicle systems, mechanical assemblies, and workshop procedures on commercial vehicles.",
     "highlights": [
-      "Designed and 3D printed a modular 5:1 compound planetary reduction gearbox with zero-backlash tuning.",
-      "Engineered parametric structural brackets with optimized mass-to-stiffness ratios using rib reinforcements.",
-      "Implemented automated Python scripts to extract dimensional parameters directly from CAD solid geometries."
+      "Assisted in routine servicing and maintenance of commercial vehicles including engine oil changes, filter replacements, and fluid top-ups.",
+      "Observed and assisted in inspection and basic repair of braking systems, suspension components, and drivetrain assemblies.",
+      "Gained practical understanding of how mechanical systems behave under real operating conditions — complementing theoretical coursework."
     ],
-    "tools": ["Parametric CAD", "DFAM (3D Printing)", "Python", "FEA Analysis"]
-  },
-  {
-    "id": "WORK_003",
-    "period": "2025 — FUTURE",
-    "role": "Mechanical / Automation Engineering Intern",
-    "organization": "Open for Internship & Research Collaborations",
-    "location": "Bengaluru / Remote",
-    "type": "FUTURE ROLE PLACEHOLDER",
-    "description": "Seeking opportunities in Mechanical Design, CAD Modeling, Mechanism Development, Robotics Hardware, or Computational Engineering.",
-    "highlights": [
-      "Ready to contribute to CAD modeling, drafting, prototyping, and test automation.",
-      "Eager to learn industrial production standards and manufacturing line operations."
-    ],
-    "tools": ["SolidWorks", "FreeCAD", "Python", "Hardware Prototyping"]
+    "tools": ["Hand Tools", "Workshop Equipment", "Commercial Vehicle Systems"]
   }
 ]

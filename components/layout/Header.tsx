@@ -53,11 +53,15 @@ export const Header: React.FC<HeaderProps> = ({
 
           {/* Center: Live Coordinates & Micro-Metadata (Hidden on mobile) */}
           <div className="hidden md:flex items-center space-x-4 text-xs font-mono text-surface-500 dark:text-surface-400">
-            <div className="flex items-center space-x-1.5">
-              <Crosshair size={10} className="text-surface-400 dark:text-surface-500" />
-              <span className="tracking-wider">{coordinates}</span>
-            </div>
-            <span className="text-surface-300 dark:text-surface-700">|</span>
+            {coordinates && (
+              <>
+                <div className="flex items-center space-x-1.5">
+                  <Crosshair size={10} className="text-surface-400 dark:text-surface-500" />
+                  <span className="tracking-wider">{coordinates}</span>
+                </div>
+                <span className="text-surface-300 dark:text-surface-700">|</span>
+              </>
+            )}
             <div className="flex items-center space-x-1.5">
               <span className="w-1.5 h-1.5 bg-emerald-500 rounded-none inline-block animate-pulse" />
               <span className="text-surface-700 dark:text-surface-300 tracking-wider">SYS_OK</span>

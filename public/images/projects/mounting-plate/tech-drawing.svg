@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" fill="none">
+  <rect width="1000" height="650" fill="#09090b" />
+  
+  <defs>
+    <pattern id="mpgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#18181b" stroke-width="0.8" />
+    </pattern>
+  </defs>
+  <rect width="1000" height="650" fill="url(#mpgrid)" />
+  
+  <!-- Outer Drawing Frame -->
+  <rect x="25" y="25" width="950" height="600" stroke="#27272a" stroke-width="1" fill="none" />
+  
+  <!-- Title Block -->
+  <g transform="translate(640, 480)">
+    <rect x="0" y="0" width="335" height="145" fill="#121214" stroke="#3f3f46" stroke-width="1" />
+    <line x1="0" y1="35" x2="335" y2="35" stroke="#27272a" stroke-width="1" />
+    <line x1="0" y1="70" x2="335" y2="70" stroke="#27272a" stroke-width="1" />
+    <line x1="0" y1="105" x2="335" y2="105" stroke="#27272a" stroke-width="1" />
+    <line x1="165" y1="35" x2="165" y2="145" stroke="#27272a" stroke-width="1" />
+    
+    <text x="15" y="24" font-family="monospace" font-size="12" fill="#ffffff" font-weight="600">MOUNTING PLATE</text>
+    <text x="15" y="55" font-family="monospace" font-size="10" fill="#71717a">DWG NO: DWG-002</text>
+    <text x="180" y="55" font-family="monospace" font-size="10" fill="#71717a">SCALE: 1:1</text>
+    <text x="15" y="90" font-family="monospace" font-size="10" fill="#71717a">DESIGNER: DARSHAN S</text>
+    <text x="180" y="90" font-family="monospace" font-size="10" fill="#71717a">MATERIAL: AL 6061 / STEEL</text>
+    <text x="15" y="127" font-family="monospace" font-size="10" fill="#71717a">UNITS: mm [METRIC]</text>
+    <text x="180" y="127" font-family="monospace" font-size="10" fill="#71717a">TOLERANCE: ISO 2768-m</text>
+  </g>
+
+  <!-- Plan / Top View (120 × 80 mm with 4× Ø8 holes and R5 corners) -->
+  <g transform="translate(180, 80)">
+    <text x="0" y="-15" font-family="monospace" font-size="11" fill="#71717a">TOP PLAN VIEW</text>
+    
+    <!-- Rounded Rectangle 120 × 80 mm (scaled 3.2x -> 384 × 256 mm) -->
+    <rect x="0" y="0" width="384" height="256" rx="16" ry="16" fill="#18181b" stroke="#ffffff" stroke-width="2" />
+    
+    <!-- 4× Holes Ø8 (scaled radius = 13px) -->
+    <!-- Pitch 60mm horizontal (192px), Pitch 40mm vertical (128px) -->
+    <!-- Center of plate is (192, 128). Holes at x = 192 - 96 = 96, x = 192 + 96 = 288. y = 128 - 64 = 64, y = 128 + 64 = 192. -->
+    
+    <!-- Top-Left Hole -->
+    <circle cx="96" cy="64" r="13" fill="#09090b" stroke="#ffffff" stroke-width="1.5" />
+    <line x1="76" y1="64" x2="116" y2="64" stroke="#ef4444" stroke-width="0.8" stroke-dasharray="3 2" />
+    <line x1="96" y1="44" x2="96" y2="84" stroke="#ef4444" stroke-width="0.8" stroke-dasharray="3 2" />
+
+    <!-- Top-Right Hole -->
+    <circle cx="288" cy="64" r="13" fill="#09090b" stroke="#ffffff" stroke-width="1.5" />
+    <line x1="268" y1="64" x2="308" y2="64" stroke="#ef4444" stroke-width="0.8" stroke-dasharray="3 2" />
+    <line x1="288" y1="44" x2="288" y2="84" stroke="#ef4444" stroke-width="0.8" stroke-dasharray="3 2" />
+
+    <!-- Bottom-Left Hole -->
+    <circle cx="96" cy="192" r="13" fill="#09090b" stroke="#ffffff" stroke-width="1.5" />
+    <line x1="76" y1="192" x2="116" y2="192" stroke="#ef4444" stroke-width="0.8" stroke-dasharray="3 2" />
+    <line x1="96" y1="172" x2="96" y2="212" stroke="#ef4444" stroke-width="0.8" stroke-dasharray="3 2" />
+
+    <!-- Bottom-Right Hole -->
+    <circle cx="288" cy="192" r="13" fill="#09090b" stroke="#ffffff" stroke-width="1.5" />
+    <line x1="268" y1="192" x2="308" y2="192" stroke="#ef4444" stroke-width="0.8" stroke-dasharray="3 2" />
+    <line x1="288" y1="172" x2="288" y2="212" stroke="#ef4444" stroke-width="0.8" stroke-dasharray="3 2" />
+
+    <!-- Dimensions -->
+    <!-- Length 120 -->
+    <line x1="0" y1="285" x2="384" y2="285" stroke="#a1a1aa" stroke-width="0.8" />
+    <path d="M 0 280 L 0 290 M 384 280 L 384 290" stroke="#a1a1aa" />
+    <text x="192" y="305" font-family="monospace" font-size="11" fill="#ffffff" text-anchor="middle">120.00</text>
+
+    <!-- Width 80 -->
+    <line x1="420" y1="0" x2="420" y2="256" stroke="#a1a1aa" stroke-width="0.8" />
+    <path d="M 415 0 L 425 0 M 415 256 L 425 256" stroke="#a1a1aa" />
+    <text x="435" y="133" font-family="monospace" font-size="11" fill="#ffffff">80.00</text>
+
+    <!-- Horizontal Pitch 60 -->
+    <line x1="96" y1="-25" x2="288" y2="-25" stroke="#a1a1aa" stroke-width="0.8" />
+    <path d="M 96 -30 L 96 -20 M 288 -30 L 288 -20" stroke="#a1a1aa" />
+    <line x1="96" y1="64" x2="96" y2="-30" stroke="#71717a" stroke-width="0.8" stroke-dasharray="2 2" />
+    <line x1="288" y1="64" x2="288" y2="-30" stroke="#71717a" stroke-width="0.8" stroke-dasharray="2 2" />
+    <text x="192" y="-32" font-family="monospace" font-size="11" fill="#ffffff" text-anchor="middle">60.00</text>
+
+    <!-- Vertical Pitch 40 -->
+    <line x1="475" y1="64" x2="475" y2="192" stroke="#a1a1aa" stroke-width="0.8" />
+    <path d="M 470 64 L 480 64 M 470 192 L 480 192" stroke="#a1a1aa" />
+    <line x1="288" y1="64" x2="480" y2="64" stroke="#71717a" stroke-width="0.8" stroke-dasharray="2 2" />
+    <line x1="288" y1="192" x2="480" y2="192" stroke="#71717a" stroke-width="0.8" stroke-dasharray="2 2" />
+    <text x="490" y="133" font-family="monospace" font-size="11" fill="#ffffff">40.00</text>
+
+    <!-- Hole callout: 4× Ø8 -->
+    <line x1="96" y1="64" x2="-30" y2="30" stroke="#a1a1aa" stroke-width="0.8" />
+    <text x="-35" y="33" font-family="monospace" font-size="11" fill="#ffffff" text-anchor="end">4× Ø8.00 THRU</text>
+
+    <!-- Corner Radius callout R5 -->
+    <line x1="375" y1="245" x2="430" y2="300" stroke="#a1a1aa" stroke-width="0.8" />
+    <text x="435" y="305" font-family="monospace" font-size="10" fill="#ffffff">4× R5.00</text>
+  </g>
+
+  <!-- Front View Projection (10 mm thickness) -->
+  <g transform="translate(180, 440)">
+    <text x="0" y="-15" font-family="monospace" font-size="11" fill="#71717a">FRONT ELEVATION</text>
+    <rect x="0" y="0" width="384" height="32" fill="#18181b" stroke="#ffffff" stroke-width="2" />
+    
+    <!-- Hole hidden lines -->
+    <line x1="83" y1="0" x2="83" y2="32" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="2 2" />
+    <line x1="109" y1="0" x2="109" y2="32" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="2 2" />
+    <line x1="275" y1="0" x2="275" y2="32" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="2 2" />
+    <line x1="301" y1="0" x2="301" y2="32" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="2 2" />
+
+    <!-- Thickness dim 10 -->
+    <line x1="-30" y1="0" x2="-30" y2="32" stroke="#a1a1aa" stroke-width="0.8" />
+    <path d="M -35 0 L -25 0 M -35 32 L -25 32" stroke="#a1a1aa" />
+    <text x="-40" y="20" font-family="monospace" font-size="10" fill="#ffffff" text-anchor="end">10.00</text>
+  </g>
+</svg>

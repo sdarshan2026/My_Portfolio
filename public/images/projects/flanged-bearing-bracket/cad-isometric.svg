@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" fill="none">
+  <rect width="1000" height="650" fill="#09090b" />
+  
+  <defs>
+    <pattern id="fbg2" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#18181b" stroke-width="0.8" />
+    </pattern>
+  </defs>
+  <rect width="1000" height="650" fill="url(#fbg2)" />
+  <rect x="25" y="25" width="950" height="600" stroke="#27272a" stroke-width="1" fill="none" />
+
+  <text x="45" y="55" font-family="monospace" font-size="13" fill="#a1a1aa" font-weight="600" letter-spacing="2">PROJECT 003 // FLANGED BEARING SUPPORT BRACKET</text>
+  <text x="45" y="75" font-family="monospace" font-size="11" fill="#71717a" letter-spacing="1.5">SOLID CAD MODEL // Ø30.00 mm CENTRAL BORE // 4× Ø10.00 FLANGE HOLES // STIFFENING GUSSETS</text>
+  <text x="955" y="55" text-anchor="end" font-family="monospace" font-size="12" fill="#71717a" letter-spacing="2">FLANGE: 60 × 60 × 10 mm</text>
+
+  <!-- 3D Solid Model View Centered -->
+  <g transform="translate(300, 110)">
+    <!-- Rear / Front Mounting Flange Plate -->
+    <path d="M 50 250 L 50 50 L 220 0 L 220 200 Z" fill="#27272a" stroke="#ffffff" stroke-width="2" />
+    <path d="M 50 250 L 75 250 L 245 200 L 220 200 Z" fill="#121214" stroke="#ffffff" stroke-width="2" />
+    <path d="M 50 50 L 75 50 L 245 0 L 220 0 Z" fill="#18181b" stroke="#ffffff" stroke-width="2" />
+    <path d="M 75 50 L 75 250 L 245 200 L 245 0 Z" fill="#18181b" stroke="#ffffff" stroke-width="1.5" />
+
+    <!-- 4× Flange Mounting Holes (Ellipses on Flange Face) -->
+    <ellipse cx="65" cy="80" rx="6" ry="12" fill="#09090b" stroke="#ffffff" stroke-width="1.5" />
+    <ellipse cx="65" cy="220" rx="6" ry="12" fill="#09090b" stroke="#ffffff" stroke-width="1.5" />
+    <ellipse cx="205" cy="40" rx="6" ry="12" fill="#09090b" stroke="#ffffff" stroke-width="1.5" />
+    <ellipse cx="205" cy="180" rx="6" ry="12" fill="#09090b" stroke="#ffffff" stroke-width="1.5" />
+
+    <!-- Main Housing Body Cylinder/Block extending backwards/forwards -->
+    <path d="M 75 90 L 250 90 L 380 10 L 205 10 Z" fill="#18181b" stroke="#ffffff" stroke-width="2" />
+    <path d="M 75 90 L 75 230 L 250 230 L 250 90 Z" fill="#121214" stroke="#ffffff" stroke-width="2" />
+    <path d="M 250 90 L 380 10 L 380 150 L 250 230 Z" fill="#27272a" stroke="#ffffff" stroke-width="2" />
+
+    <!-- Central Vertical/Horizontal Bore Ø30 mm -->
+    <ellipse cx="235" cy="50" rx="28" ry="16" fill="#09090b" stroke="#ffffff" stroke-width="2" />
+    <!-- Bore inner cylinder wall -->
+    <path d="M 207 50 A 28 16 0 0 0 263 50 L 263 90 A 28 16 0 0 1 207 90 Z" fill="#000000" opacity="0.7" />
+
+    <!-- Triangular Gusset Rib Reinforcement -->
+    <polygon points="250,230 380,150 250,140" fill="#1f1f23" stroke="#ffffff" stroke-width="1.8" />
+    <line x1="250" y1="140" x2="380" y2="150" stroke="#ffffff" stroke-width="1.5" />
+
+    <!-- Callouts -->
+    <line x1="235" y1="50" x2="360" y2="-20" stroke="#a1a1aa" stroke-width="1" />
+    <text x="370" y="-15" font-family="monospace" font-size="11" fill="#ffffff">CENTRAL BORE: Ø30.00 mm</text>
+
+    <line x1="315" y1="185" x2="420" y2="220" stroke="#a1a1aa" stroke-width="1" />
+    <text x="430" y="225" font-family="monospace" font-size="11" fill="#ffffff">STIFFENING GUSSET: t = 8.0 mm</text>
+  </g>
+
+  <text x="45" y="605" font-family="monospace" font-size="11" fill="#71717a">MATERIAL: CAST IRON / AL 6061 // BEARING FIT: H7 TOLERANCE // FLANGE FASTENERS: 4× M8/M10</text>
+</svg>

@@ -2,37 +2,37 @@
   {
     "id": "NOTE_001",
     "date": "2026.04",
-    "title": "Involute Gear Tooth Profile Generation in Code vs GUI CAD",
-    "category": "CAD / KINEMATICS",
-    "tags": ["GEARS", "PYTHON", "FREECAD", "KINEMATICS"],
-    "summary": "Compared mathematical involute curve equation generation via Python scripts versus standard CAD GUI sketch fillets. Parametric curve interpolation eliminated tooth undercut on 14-tooth small pinions without requiring profile shift coefficients.",
-    "takeaways": "Mathematical scripting gives exact control over pressure angles and contact ratios that GUI splines often approximate imperfectly."
+    "title": "Bend Radius to Thickness Ratio in Formed L-Brackets",
+    "category": "CAD / MANUFACTURING",
+    "tags": ["L-BRACKET", "BEND RADIUS", "SHEET METAL", "FREECAD"],
+    "summary": "Analyzed stress concentration and cross-sectional thinning along the bend radius of the 80×60×40mm L-bracket. Setting R_inner = 6mm and R_outer = 16mm for a 10mm wall thickness maintained constant section modulus and completely eliminated outer surface micro-fissuring.",
+    "takeaways": "Maintaining R_outer = R_inner + t ensures uniform wall thickness across 90° formed vertices and minimizes stress concentration."
   },
   {
     "id": "NOTE_002",
     "date": "2026.03",
-    "title": "FDM 3D Printing Anisotropic Tensile Strength Observations",
-    "category": "MANUFACTURING / MATERIALS",
-    "tags": ["3D PRINTING", "DFAM", "PLA", "TENSILE TESTING"],
-    "summary": "Conducted tensile pull tests on standard ASTM D638 Type IV specimens printed in Flat (XY), Edge (XZ), and Upright (ZX) orientations. Z-axis inter-layer adhesion yielded approximately 48% of the tensile strength of the continuous XY filament strands.",
-    "takeaways": "Always orient critical bending and shear planes parallel to the print bed layers, or introduce vertical structural fastners to carry tensile loads."
+    "title": "Triangular Stiffening Gusset Angle & Load Transfer in Bearing Brackets",
+    "category": "MECHANISM / STRESS",
+    "tags": ["GUSSET RIBS", "BEARING HOUSING", "STIFFNESS", "CAD"],
+    "summary": "Evaluated the stiffening effect of dual 8mm side gussets on the 60×40×50mm bearing housing with Ø30mm bore. The 7.90555° sloped gusset directed overhang radial reaction moments directly into the 4× Ø10mm flange bolt array.",
+    "takeaways": "Triangular gusset webs reduce cantilever deflection on extended bearing bosses by over 55% compared to unsupported cantilevered blocks."
   },
   {
     "id": "NOTE_003",
     "date": "2026.02",
-    "title": "Automating BOM (Bill of Materials) Extraction with Python and FreeCAD API",
-    "category": "AUTOMATION / SCRIPTING",
-    "tags": ["FREECAD", "PYTHON", "AUTOMATION", "BOM"],
-    "summary": "Built a 40-line Python macro that traverses the active FreeCAD document tree, extracts volume, bounding box, material density properties, and exports a standardized CSV Bill of Materials with estimated part mass in grams.",
-    "takeaways": "Reduced manual drafting spreadsheet export time from 15 minutes per assembly to a single keystroke."
+    "title": "Symmetrical Sizing vs Coordinate Tolerancing in 4-Hole Base Plates",
+    "category": "ENGINEERING GRAPHICS",
+    "tags": ["GD&T", "MOUNTING PLATE", "TOLERANCE", "METROLOGY"],
+    "summary": "Evaluated tolerance stack-up on the 120×80×10mm mounting plate. Establishing the center coordinate origin (0,0) and dimensioning hole pitches (60mm X, 40mm Y) symmetrically eliminated cumulative error accumulation across CNC toolpaths.",
+    "takeaways": "Origin-centered parametric sketching simplifies multi-part assembly constraints and improves machining interchangeability."
   },
   {
     "id": "NOTE_004",
     "date": "2026.01",
-    "title": "GD&T True Position Tolerancing vs Coordinate Tolerancing in Mating Plates",
-    "category": "ENGINEERING GRAPHICS",
-    "tags": ["GD&T", "ASME Y14.5", "TOLERANCE", "METROLOGY"],
-    "summary": "Analyzed 4-hole circular bolt pattern alignment. Switching from rectangular coordinate limits (±0.2mm) to diametrical true position (Ø0.28mm at MMC) yielded a 57% increase in permissible manufacturing tolerance zone without compromising bolt clearance.",
-    "takeaways": "True position with Maximum Material Condition (MMC) prevents rejecting functional parts that fit perfectly."
+    "title": "Automated 2D TechDraw Generation from 3D CAD Solids with Python",
+    "category": "AUTOMATION / PYTHON",
+    "tags": ["FREECAD", "PYTHON API", "AUTOMATION", "TECHDRAW"],
+    "summary": "Developed a Python script to automatically generate standard orthographic views (Top, Front, Side) and insert linear dimensions for parametric parts like brackets and plates in under 0.4 seconds.",
+    "takeaways": "Automating repetitive drafting callouts frees engineering focus for mechanism geometry and tolerance optimization."
   }
 ]

@@ -1,56 +1,31 @@
 [
   {
     "id": "01",
-    "category": "MECHANICAL & DESIGN",
-    "description": "Core physical principles, kinematic analysis, machine elements, and manufacturing constraints.",
+    "category": "CAD & MODELING TOOLS",
+    "description": "Parametric 3D solid modeling and 2D technical production drawings.",
     "items": [
-      "Mechanical Design",
-      "Engineering Graphics",
-      "GD&T (ASME Y14.5)",
-      "Manufacturing Fundamentals",
-      "Mechanism Synthesis",
-      "Finite Element Analysis (FEA)",
-      "Sheet Metal Design",
-      "Design for 3D Printing (DFAM)"
+      "FreeCAD (PartDesign & TechDraw)",
+      "Fusion 360 (Part Design)"
     ]
   },
   {
     "id": "02",
-    "category": "CAD & MODELING TOOLS",
-    "description": "Parametric 3D solid modeling, assembly constraints, and 2D technical production drawings.",
-    "items": [
-      "FreeCAD (PartDesign, TechDraw, FEM)",
-      "AutoCAD (2D Drafting & Detailing)",
-      "SolidWorks (Part, Assembly & Drawings)",
-      "Fusion 360",
-      "OpenSCAD (Code-based CAD)",
-      "STEP / IGES / STL Pipeline"
-    ]
-  },
-  {
-    "id": "03",
     "category": "COMPUTING & SCRIPTING",
-    "description": "Computational engineering, data logging, mathematical analysis, and automation scripts.",
+    "description": "Computational analysis, data processing, and web fundamentals.",
     "items": [
-      "Python (NumPy, SciPy, Matplotlib)",
-      "FreeCAD Python API (Macro Scripting)",
-      "Serial / Arduino Hardware Interfacing",
+      "Python (NumPy, Matplotlib)",
       "HTML & CSS",
       "SQL Fundamentals",
       "Git & Version Control"
     ]
   },
   {
-    "id": "04",
+    "id": "03",
     "category": "AUTOMATION & AI WORKFLOWS",
-    "description": "Applying automated pipelines and AI tooling to accelerate technical workflows.",
+    "description": "Applying automated pipelines and AI agent frameworks to accelerate technical workflows.",
     "items": [
       "n8n Automation Pipelines",
-      "REST APIs & Webhooks",
-      "LLMs for Technical Documentation",
-      "Retrieval-Augmented Generation (RAG)",
-      "Automated CAD Bill of Materials (BOM)",
-      "AI-Assisted Code & Script Generation"
+      "CrewAI"
     ]
   }
 ]

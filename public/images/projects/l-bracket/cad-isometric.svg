@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" fill="none">
+  <rect width="1000" height="650" fill="#09090b" />
+  
+  <defs>
+    <pattern id="lgrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#18181b" stroke-width="0.8" />
+    </pattern>
+  </defs>
+  <rect width="1000" height="650" fill="url(#lgrid)" />
+  <rect x="25" y="25" width="950" height="600" stroke="#27272a" stroke-width="1" fill="none" />
+
+  <text x="45" y="55" font-family="monospace" font-size="13" fill="#a1a1aa" font-weight="600" letter-spacing="2">PROJECT 001 // L-BRACKET</text>
+  <text x="45" y="75" font-family="monospace" font-size="11" fill="#71717a" letter-spacing="1.5">SOLID CAD MODEL // 80 × 60 × 40 mm // THICKNESS: 10 mm // BEND: R6 / R16</text>
+  <text x="955" y="55" text-anchor="end" font-family="monospace" font-size="12" fill="#71717a" letter-spacing="2">2× Ø11.00 HOLES</text>
+
+  <!-- 3D Solid Model View Centered -->
+  <g transform="translate(320, 100)">
+    <!-- Base Plate Extrusion -->
+    <path d="M 50 340 L 260 340 L 370 240 L 160 240 Z" fill="#18181b" stroke="#ffffff" stroke-width="2" />
+    <path d="M 50 340 L 50 375 L 260 375 L 260 340 Z" fill="#121214" stroke="#ffffff" stroke-width="2" />
+    <path d="M 260 340 L 370 240 L 370 275 L 260 375 Z" fill="#27272a" stroke="#ffffff" stroke-width="2" />
+
+    <!-- Upright Wall -->
+    <path d="M 50 340 L 50 80 L 160 0 L 160 240 Z" fill="#18181b" stroke="#ffffff" stroke-width="2" />
+    <path d="M 50 80 L 85 80 L 195 0 L 160 0 Z" fill="#27272a" stroke="#ffffff" stroke-width="2" />
+    <path d="M 85 80 L 85 315 L 195 215 L 195 0 Z" fill="#121214" stroke="#ffffff" stroke-width="1.5" />
+
+    <!-- Inner Fillet Blend (R6) -->
+    <path d="M 85 315 Q 95 340 120 340 L 195 240 Q 185 215 160 215 Z" fill="#1f1f23" opacity="0.8" />
+
+    <!-- Mounting Hole on Base (Ø11) -->
+    <ellipse cx="205" cy="300" rx="20" ry="12" fill="#09090b" stroke="#ffffff" stroke-width="1.8" />
+    <!-- Hole depth -->
+    <path d="M 185 300 A 20 12 0 0 0 225 300 L 225 320 A 20 12 0 0 1 185 320 Z" fill="#000000" opacity="0.6" />
+
+    <!-- Mounting Hole on Upright (Ø11) -->
+    <ellipse cx="105" cy="170" rx="14" ry="24" fill="#09090b" stroke="#ffffff" stroke-width="1.8" />
+    
+    <!-- Technical Callouts -->
+    <line x1="205" y1="300" x2="310" y2="350" stroke="#a1a1aa" stroke-width="1" />
+    <text x="320" y="355" font-family="monospace" font-size="11" fill="#ffffff">BASE HOLE: Ø11.00 mm (25mm from edge)</text>
+
+    <line x1="105" y1="170" x2="-20" y2="120" stroke="#a1a1aa" stroke-width="1" />
+    <text x="-30" y="125" font-family="monospace" font-size="11" fill="#ffffff" text-anchor="end">UPRIGHT HOLE: Ø11.00 mm (h = 64mm)</text>
+  </g>
+
+  <text x="45" y="605" font-family="monospace" font-size="11" fill="#71717a">MATERIAL: MILD STEEL / 6061 ALUMINUM // INNER RADIUS: R6 // OUTER RADIUS: R16 // THICKNESS: 10mm</text>
+</svg>

@@ -1,8 +1,8 @@
 ---
 title: "Automated Parametric CAD Dimension Exporter & Drawing Pipeline"
 slug: "cad-dim-automation"
-partNumber: "PRJ_004"
-category: "AUTOMATION / SCRIPTING"
+partNumber: "PROJECT 004"
+category: "AUTOMATION / PYTHON"
 date: "2025.11"
 status: "ACTIVE"
 tools: ["Python 3", "FreeCAD Python API", "TechDraw Module", "ReportLab PDF"]
@@ -13,7 +13,7 @@ images:
     caption: "Automated workflow pipeline: FreeCAD STEP model → Geometric parsing → 2D Drawing + CSV BOM."
     type: "SYSTEM ARCHITECTURE"
   - url: "/images/projects/cad-dim-automation/cli-terminal.svg"
-    caption: "CLI terminal interface showing batch extraction logs across 24 assembly sub-components."
+    caption: "CLI terminal interface showing batch extraction logs across L-Bracket, Mounting Plate, and Bearing Support parts."
     type: "CODE & OUTPUT"
   - url: "/images/projects/cad-dim-automation/generated-drawing.svg"
     caption: "Programmatically generated A3 technical drawing with automatic boundary box dimensions."
@@ -31,7 +31,7 @@ specifications:
     value: "Git Hook / Headless CLI Batch Run"
   - label: "Dependencies"
     value: "FreeCAD Headless, NumPy, Pandas"
-github: "https://github.com/darshan-engineering/freecad-batch-dimension-exporter"
+github: "https://github.com/sdarshan2026/freecad-batch-dimension-exporter"
 cadDownload: "#"
 ---
 
@@ -39,7 +39,7 @@ cadDownload: "#"
 
 In multi-part mechanical assemblies, manual drafting tasks—such as creating bounding box dimensional callouts, calculating volumetric masses, and exporting CSV Bills of Materials (BOM)—are tedious, prone to human transcription errors, and repetitive across engineering revisions.
 
-This project produced a standalone headless Python CLI automation tool built atop the FreeCAD Python API that parses raw 3D CAD files, computes mass properties, extracts key geometric bounding dimensions, and programmatically renders standardized 2D TechDraw manufacturing pages.
+This project produced a standalone headless Python CLI automation tool built atop the FreeCAD Python API that parses raw 3D CAD files (such as the L-Bracket, Mounting Plate, and Bearing Housing), computes mass properties, extracts key geometric bounding dimensions, and programmatically renders standardized 2D TechDraw manufacturing pages.
 
 ---
 
@@ -83,4 +83,4 @@ To determine principal bounding envelope dimensions regardless of arbitrary CAD 
 ## Future Improvements
 
 - Add computer vision / LLM integration to auto-generate engineering title block revision notes.
-- Support automated hole callout grouping (e.g. `4× Ø6.6 THRU, C'BORE Ø11 ↧ 6.5`).
+- Support automated hole callout grouping (e.g. `4× Ø10 THRU, PITCH 40×40`).

@@ -2,8 +2,8 @@
   "name": "Darshan S",
   "title": "Mechanical Engineering Student",
   "tagline": "Mechanical Design / CAD / Automation / AI-Assisted Engineering",
-  "location": "Bengaluru, India",
-  "coordinates": "12.9716° N, 77.5946° E",
+  "location": "Coimbatore, Tamil Nadu",
+  "coordinates": "",
   "year": "2026",
   "status": "SYS_OPERATIONAL // UNDERGRADUATE",
   "shortBio": "I build, analyze, and document systems across mechanical engineering, CAD modeling, mechanism design, automation, and computational workflows. Grounded in manufacturing fundamentals and physical principles, augmented with modern code.",
@@ -18,10 +18,10 @@
     "philosophy": "Design begins with first principles—forces, material constraints, and manufacturing feasibility. Digital tools exist to serve physical reality."
   },
   "contact": {
-    "email": "darshan.engineering.archive@example.com",
-    "emailPlaceholder": "darshan[at]engineering-domain.com",
-    "github": "https://github.com/darshan-engineering",
-    "linkedin": "https://linkedin.com/in/darshan-engineering",
+    "email": "sdarshan2026@gmail.com",
+    "emailPlaceholder": "sdarshan2026[at]gmail.com",
+    "github": "https://github.com/sdarshan2026",
+    "linkedin": "www.linkedin.com/in/darshan-selvakumar",
     "cadRepo": "https://grabcad.com/darshan.engineering",
     "resumeUrl": "#"
   },

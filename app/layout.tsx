@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     siteName: "Darshan S Engineering Archive",
     images: [
       {
-        url: "/images/projects/l-bracket-mount/cad-isometric.svg",
+        url: "/images/projects/l-bracket/cad-isometric.svg",
         width: 1200,
         height: 630,
         alt: "Darshan S Mechanical Engineering Archive",
