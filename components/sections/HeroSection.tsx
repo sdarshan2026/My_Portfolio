@@ -58,14 +58,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ profile }) => {
           {/* Authentic Personal Statement */}
           <div className="border-l-2 border-black dark:border-white pl-4 sm:pl-6 py-1 space-y-3">
             <p className="text-base sm:text-lg text-surface-800 dark:text-surface-200 leading-relaxed font-sans font-light">
-              I study mechanical engineering and document what I build across{" "}
-              <strong className="text-black dark:text-white font-medium">CAD solid modeling</strong>,{" "}
-              <strong className="text-black dark:text-white font-medium">mechanism design</strong>,{" "}
-              <strong className="text-black dark:text-white font-medium">Python automation</strong>, and{" "}
-              <strong className="text-black dark:text-white font-medium">AI-assisted engineering</strong>.
+              I am a first-year mechanical engineering student developing practical skills across <strong className="text-black dark:text-white font-medium">CAD modelling</strong>, <strong className="text-black dark:text-white font-medium">mechanical design</strong>, and <strong className="text-black dark:text-white font-medium">manufacturing fundamentals</strong>.
             </p>
             <p className="text-xs sm:text-sm text-surface-600 dark:text-surface-400 font-mono leading-relaxed">
-              Learning through direct experimentation, first-principles physics, and iterative manufacturing.
+              Learning through careful modelling, practical observation, measurement, and iteration.
             </p>
           </div>
 
@@ -82,16 +78,16 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ profile }) => {
                 KINEMATICS
               </TechLabel>
               <TechLabel variant="bordered" size="xs">
-                PYTHON SCRIPTING
+                MANUFACTURING
               </TechLabel>
               <TechLabel variant="bordered" size="xs">
-                MECHATRONICS
+                PRECISION
               </TechLabel>
               <TechLabel variant="bordered" size="xs">
-                AI WORKFLOWS
+                SOLIDWORKS
               </TechLabel>
               <TechLabel variant="bordered" size="xs">
-                GD&T DRAFTING
+                ENGINEERING GRAPHICS
               </TechLabel>
             </div>
           </div>
