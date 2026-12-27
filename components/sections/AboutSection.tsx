@@ -36,7 +36,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ profile }) => {
               {profile.about.intro}
             </p>
             <p className="text-sm sm:text-base text-surface-700 dark:text-surface-300 font-normal">
-              My engineering philosophy revolves around a tight feedback loop: derive the governing equations, model the parametric CAD solid, manufacture or 3D print a functional prototype, measure physical tolerances, and refine using computational automation.
+              I am working towards a practical design process: understand the component's function, create and review its CAD model, consider how it could be manufactured, and learn how to inspect the finished part.
             </p>
           </div>
 
