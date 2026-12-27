@@ -9,9 +9,14 @@
     "description": "Pursuing undergraduate studies in Mechanical Engineering, developing a foundation in engineering graphics, mechanical principles, CAD, and manufacturing.",
     "highlights": [
       "Developing engineering drawing skills through standard orthographic projection and dimensioning exercises.",
-      "Building mechanical component models using CAD software and practising technical drawing preparation."
+      "Building mechanical component models using CAD software and practising technical drawing preparation.",
+      "Used Vernier calipers and micrometers during college practicals to develop hands-on familiarity with dimensional measurement."
     ],
-    "tools": ["FreeCAD", "SolidWorks", "Engineering Graphics"]
+    "tools": [
+      "FreeCAD",
+      "SolidWorks",
+      "Engineering Graphics"
+    ]
   },
   {
     "id": "WORK_002",
@@ -25,6 +30,10 @@
       "Carried out and assisted with routine servicing tasks, including engine oil changes, filter replacements, and fluid top-ups.",
       "Gained workshop exposure to commercial vehicle systems and maintenance practices."
     ],
-    "tools": ["Hand Tools", "Workshop Equipment", "Commercial Vehicle Systems"]
+    "tools": [
+      "Hand Tools",
+      "Workshop Equipment",
+      "Commercial Vehicle Systems"
+    ]
   }
 ]
