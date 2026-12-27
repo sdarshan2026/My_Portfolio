@@ -173,3 +173,87 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   .grade-number { font-size: 39px; }
   .site-footer { font-size: 7px; letter-spacing: .1em; }
 }
+
+
+/* Technical graphic layer */
+.hero-visual {
+  position: relative;
+  isolation: isolate;
+  background-color: #e5e7e1;
+  background-image:
+    linear-gradient(rgba(102, 113, 99, .075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(102, 113, 99, .075) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.hero-visual::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(116, 125, 112, .22);
+  pointer-events: none;
+}
+.stage-drawing {
+  position: relative;
+  filter: drop-shadow(0 5px 2px rgba(46, 55, 45, .035));
+  animation: drawing-arrive .9s cubic-bezier(.2,.7,.2,1) both;
+}
+.visual-topline, .visual-caption { position: relative; z-index: 1; }
+.project-placeholder, .project-image {
+  background-image:
+    linear-gradient(rgba(102, 113, 99, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(102, 113, 99, .06) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+.project-placeholder {
+  isolation: isolate;
+  transition: border-color .25s ease, background-color .25s ease;
+}
+.project-placeholder::before { z-index: -1; }
+.project-placeholder::after { z-index: -1; }
+.project-card-current:hover .project-placeholder {
+  border-color: #aeb6a9;
+  background-color: #e9ebe5;
+}
+.project-card-current:hover .placeholder-cross { transform: translate(-50%, -50%) rotate(45deg); }
+.placeholder-cross { transition: transform .35s ease; }
+.project-image img { transition: transform .55s cubic-bezier(.2,.7,.2,1), filter .35s ease; }
+.project-image:hover img { filter: contrast(1.035); }
+.skill-row li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 9px;
+  border: 1px solid #d8dcd4;
+  background: rgba(248, 248, 245, .48);
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+.skill-row li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: 0 0 6px;
+  border: 1px solid var(--accent);
+  background: transparent;
+}
+.skill-row li:hover {
+  transform: translateY(-2px);
+  border-color: #b9a395;
+  background: #f8f8f5;
+}
+.project-card, .skill-row, .section-heading { animation: content-rise .65s ease both; }
+@keyframes drawing-arrive {
+  from { opacity: .35; transform: translateY(9px) scale(.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes content-rise {
+  from { opacity: .7; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
