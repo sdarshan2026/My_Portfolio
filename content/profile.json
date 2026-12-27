@@ -1,33 +1,23 @@
 {
   "name": "Darshan S",
   "title": "First-Year Mechanical Engineering Student",
-  "tagline": "Mechanical Design / CAD / Manufacturing / Precision Engineering",
-  "location": "Coimbatore, Tamil Nadu",
-  "coordinates": "",
+  "tagline": "Manufacturing engineering · CAD · Semiconductor equipment",
+  "location": "Coimbatore, Tamil Nadu, India",
   "year": "2026",
-  "status": "FIRST-YEAR UNDERGRADUATE // LEARNING IN PROGRESS",
-  "shortBio": "A first-year mechanical engineering student building a foundation in CAD, engineering graphics, manufacturing processes, and precision engineering. I learn by understanding how designs work, how parts are made, and how real components are measured and improved.",
+  "status": "FIRST-YEAR UNDERGRADUATE",
+  "shortBio": "A Mechanical Engineering student building a foundation in CAD, engineering graphics and manufacturing, with a strong interest in the mechanical systems behind semiconductor production.",
   "about": {
-    "intro": "I am a first-year Mechanical Engineering student interested in mechanical design, precision engineering, and manufacturing. I am developing my CAD skills through component modelling and technical drawings while building a stronger understanding of how engineering ideas translate into physical parts and working systems.",
+    "intro": "I am interested in manufacturing engineering because semiconductor production depends on complex equipment and carefully engineered mechanical systems. I want to understand how these machines are designed, assembled and improved, and build the skills to contribute to that work.",
     "focusAreas": [
-      "CAD modelling and engineering graphics, with ongoing practice in FreeCAD and SolidWorks.",
-      "Precision engineering fundamentals: dimensions, tolerances, fits, measurement, and inspection.",
-      "Manufacturing processes and shop-floor practices: understanding how components are produced, assembled, and checked.",
-      "Mechanical systems and mechanisms: learning how geometry, motion, forces, and material choices affect design."
+      "FreeCAD sketching and engineering drawings",
+      "SolidWorks sketching",
+      "Mechanics and Manufacturing Technology"
     ],
-    "philosophy": "Understand the function, respect the manufacturing process, measure the result, and improve the design."
+    "philosophy": "Build the fundamentals, understand the process, and improve through practical engineering work."
   },
   "contact": {
     "email": "sdarshan2026@gmail.com",
-    "emailPlaceholder": "sdarshan2026[at]gmail.com",
     "github": "https://github.com/sdarshan2026",
-    "linkedin": "https://www.linkedin.com/in/darshan-selvakumar",
-    "cadRepo": "https://grabcad.com/darshan.engineering",
-    "resumeUrl": "#"
-  },
-  "metadata": {
-    "buildStandard": "ISO 128 / ASME Y14.5",
-    "systemVersion": "ARCHIVE_V2.7",
-    "theme": "NOTHING_MONO_EDITORIAL"
+    "linkedin": "https://www.linkedin.com/in/darshan-selvakumar-a334093b2/"
   }
 }
