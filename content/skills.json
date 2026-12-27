@@ -1,32 +1,19 @@
 [
   {
     "id": "01",
-    "category": "CAD & ENGINEERING GRAPHICS",
-    "description": "Developing 3D part modelling skills and learning to communicate designs through technical drawings.",
+    "category": "FREECAD",
+    "description": "Developing confidence in basic CAD workflows and communicating part geometry.",
     "items": [
-      "FreeCAD — part modelling and TechDraw",
-      "SolidWorks — currently learning",
-      "Engineering Graphics and orthographic projection"
+      "Sketching",
+      "Engineering drawings"
     ]
   },
   {
     "id": "02",
-    "category": "MANUFACTURING & PRECISION",
-    "description": "Building foundational knowledge of how parts are made, measured, inspected, and assembled.",
+    "category": "SOLIDWORKS",
+    "description": "Currently building familiarity with the sketching environment and core tools.",
     "items": [
-      "Manufacturing process fundamentals",
-      "Vernier caliper and micrometer fundamentals",
-      "Dimensions, tolerances, and fits — currently learning"
-    ]
-  },
-  {
-    "id": "03",
-    "category": "COMPUTING & DIGITAL TOOLS",
-    "description": "Using basic programming and digital tools to support engineering learning and documentation.",
-    "items": [
-      "Python fundamentals",
-      "HTML and CSS",
-      "Git and GitHub fundamentals"
+      "Sketching"
     ]
   }
 ]
