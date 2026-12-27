@@ -4,50 +4,30 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://darshan-engineering.vercel.app"),
-  title: "Darshan S | Mechanical Engineering Portfolio & Digital Archive",
+  title: "Darshan S | Mechanical Engineering",
   description:
-    "Personal engineering portfolio and digital archive of Darshan S, a Mechanical Engineering student. Showcasing parametric CAD design, mechanism synthesis, FEA simulation, automated test fixtures, Python scripting, and AI-assisted workflows.",
+    "Mechanical Engineering student at SNS College of Technology, interested in manufacturing engineering, CAD and the mechanical systems behind semiconductor production.",
   keywords: [
     "Darshan S",
     "Mechanical Engineering",
-    "CAD Design",
+    "Manufacturing Engineering",
+    "Semiconductor Manufacturing",
     "FreeCAD",
     "SolidWorks",
-    "GD&T",
-    "Finite Element Analysis",
-    "Python Automation",
-    "Engineering Portfolio",
-    "Mechanism Design",
+    "Engineering Drawings",
   ],
   authors: [{ name: "Darshan S" }],
   creator: "Darshan S",
   openGraph: {
     type: "website",
-    locale: "en_US",
+    locale: "en_IN",
     url: "https://darshan-engineering.vercel.app",
-    title: "Darshan S | Mechanical Engineering Portfolio & Archive",
+    title: "Darshan S | Mechanical Engineering",
     description:
-      "Minimal, monochrome engineering portfolio documenting mechanical CAD design, physical prototyping, and computational automation.",
-    siteName: "Darshan S Engineering Archive",
-    images: [
-      {
-        url: "/images/projects/l-bracket/cad-isometric.svg",
-        width: 1200,
-        height: 630,
-        alt: "Darshan S Mechanical Engineering Archive",
-      },
-    ],
+      "A first-year Mechanical Engineering student building skills in CAD, engineering graphics and manufacturing.",
+    siteName: "Darshan S",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Darshan S | Mechanical Engineering Portfolio",
-    description:
-      "Minimal, monochrome engineering archive documenting CAD design, kinematics, and automation.",
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  robots: { index: true, follow: true },
 };
 
 export default function RootLayout({
@@ -56,29 +36,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className="font-sans antialiased selection:bg-black selection:text-white dark:selection:bg-white dark:selection:text-black">
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function() {
-                try {
-                  var saved = localStorage.getItem('theme');
-                  var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-                  if (saved === 'dark' || (!saved && prefersDark)) {
-                    document.documentElement.classList.add('dark');
-                    document.documentElement.style.colorScheme = 'dark';
-                  } else {
-                    document.documentElement.classList.remove('dark');
-                    document.documentElement.style.colorScheme = 'light';
-                  }
-                } catch (e) {}
-              })();
-            `,
-          }}
-        />
-        <ThemeProvider>{children}</ThemeProvider>
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
   );
 }
