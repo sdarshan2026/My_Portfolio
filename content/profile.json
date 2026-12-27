@@ -1,21 +1,21 @@
 {
   "name": "Darshan S",
-  "title": "Mechanical Engineering Student",
-  "tagline": "Mechanical Design / CAD / Automation / AI-Assisted Engineering",
+  "title": "First-Year Mechanical Engineering Student",
+  "tagline": "Mechanical Design / CAD / Manufacturing / Precision Engineering",
   "location": "Coimbatore, Tamil Nadu",
   "coordinates": "",
   "year": "2026",
-  "status": "SYS_OPERATIONAL // UNDERGRADUATE",
-  "shortBio": "I build, analyze, and document systems across mechanical engineering, CAD modeling, mechanism design, automation, and computational workflows. Grounded in manufacturing fundamentals and physical principles, augmented with modern code.",
+  "status": "FIRST-YEAR UNDERGRADUATE // LEARNING IN PROGRESS",
+  "shortBio": "A first-year mechanical engineering student building a foundation in CAD, engineering graphics, manufacturing processes, and precision engineering. I learn by understanding how designs work, how parts are made, and how real components are measured and improved.",
   "about": {
-    "intro": "I am a Mechanical Engineering undergraduate focused on mechanical design, CAD modeling, kinematics, and modern engineering tooling. My interest lies at the intersection of classical mechanics and digital workflow acceleration—using computational tools, automation, and AI not as gimmicks, but to design, iterate, and build real-world physical hardware faster and with greater precision.",
+    "intro": "I am a first-year Mechanical Engineering student interested in mechanical design, precision engineering, and manufacturing. I am developing my CAD skills through component modelling and technical drawings while building a stronger understanding of how engineering ideas translate into physical parts and working systems.",
     "focusAreas": [
-      "Parametric 3D CAD modeling, geometric dimensioning and tolerancing (GD&T), and technical manufacturing drawings.",
-      "Mechanism synthesis, gear train design, stress analysis (FEA), and physical prototyping.",
-      "Developing Python-based CAD automation scripts, serial sensor data acquisition, and automated testing rigs.",
-      "Exploring AI-assisted engineering workflows for technical documentation, simulation post-processing, and design optimization."
+      "CAD modelling and engineering graphics, with ongoing practice in FreeCAD and SolidWorks.",
+      "Precision engineering fundamentals: dimensions, tolerances, fits, measurement, and inspection.",
+      "Manufacturing processes and shop-floor practices: understanding how components are produced, assembled, and checked.",
+      "Mechanical systems and mechanisms: learning how geometry, motion, forces, and material choices affect design."
     ],
-    "philosophy": "Design begins with first principles—forces, material constraints, and manufacturing feasibility. Digital tools exist to serve physical reality."
+    "philosophy": "Understand the function, respect the manufacturing process, measure the result, and improve the design."
   },
   "contact": {
     "email": "sdarshan2026@gmail.com",
@@ -26,8 +26,8 @@
     "resumeUrl": "#"
   },
   "metadata": {
-    "buildStandard": "ISO 128 / ASME Y14.5M",
-    "systemVersion": "ARCHIVE_V2.6",
+    "buildStandard": "ISO 128 / ASME Y14.5",
+    "systemVersion": "ARCHIVE_V2.7",
     "theme": "NOTHING_MONO_EDITORIAL"
   }
 }
