@@ -1,31 +1,32 @@
 [
   {
     "id": "01",
-    "category": "CAD & MODELING TOOLS",
-    "description": "Parametric 3D solid modeling and 2D technical production drawings.",
+    "category": "CAD & ENGINEERING GRAPHICS",
+    "description": "Developing 3D part modelling skills and learning to communicate designs through technical drawings.",
     "items": [
-      "FreeCAD (PartDesign & TechDraw)",
-      "Fusion 360 (Part Design)"
+      "FreeCAD — part modelling and TechDraw",
+      "SolidWorks — currently learning",
+      "Engineering Graphics and orthographic projection"
     ]
   },
   {
     "id": "02",
-    "category": "COMPUTING & SCRIPTING",
-    "description": "Computational analysis, data processing, and web fundamentals.",
+    "category": "MANUFACTURING & PRECISION",
+    "description": "Building foundational knowledge of how parts are made, measured, inspected, and assembled.",
     "items": [
-      "Python (NumPy, Matplotlib)",
-      "HTML & CSS",
-      "SQL Fundamentals",
-      "Git & Version Control"
+      "Manufacturing process fundamentals",
+      "Vernier caliper and micrometer fundamentals",
+      "Dimensions, tolerances, and fits — currently learning"
     ]
   },
   {
     "id": "03",
-    "category": "AUTOMATION & AI WORKFLOWS",
-    "description": "Applying automated pipelines and AI agent frameworks to accelerate technical workflows.",
+    "category": "COMPUTING & DIGITAL TOOLS",
+    "description": "Using basic programming and digital tools to support engineering learning and documentation.",
     "items": [
-      "n8n Automation Pipelines",
-      "CrewAI"
+      "Python fundamentals",
+      "HTML and CSS",
+      "Git and GitHub fundamentals"
     ]
   }
 ]
