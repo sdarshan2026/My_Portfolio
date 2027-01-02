@@ -13,10 +13,11 @@ const currentProjects = [
   {
     number: "05",
     title: "Spin-coating system",
-    status: "IN DEVELOPMENT",
+    status: "PROTOTYPE BUILT",
     description:
-      "An ongoing project exploring a mechanical system for spin coating. The project entry will be expanded with design details and supporting visuals as the work develops.",
-    note: "Project documentation in progress",
+      "A prototype spin-coating system developed around a motor-driven 100 mm wafer-like disc, with manual liquid dispensing and knob-based speed control. The OLED displays an approximate RPM value; it is not measured by an RPM sensor.",
+    note: "Physical prototype · photo documentation",
+    image: "/images/spin-coating-prototype.webp",
   },
 ];
 
@@ -136,11 +137,18 @@ export default async function HomePage() {
           <div className="project-grid project-grid-current">
             {currentProjects.map((project) => (
               <article className="project-card project-card-current" key={project.number}>
-                <div className="project-placeholder">
-                  <span className="placeholder-number">{project.number}</span>
-                  <span className="placeholder-note">{project.note}</span>
-                  <div className="placeholder-cross">＋</div>
-                </div>
+                {project.image ? (
+                  <div className="project-photo">
+                    <img src={project.image} alt="Physical spin-coating prototype with motor assembly and electronic control boards" />
+                    <span className="photo-index">PROTOTYPE PHOTOGRAPH / 01</span>
+                  </div>
+                ) : (
+                  <div className="project-placeholder">
+                    <span className="placeholder-number">{project.number}</span>
+                    <span className="placeholder-note">{project.note}</span>
+                    <div className="placeholder-cross">＋</div>
+                  </div>
+                )}
                 <div className="project-meta"><span>{project.status}</span><span>PERSONAL PROJECT</span></div>
                 <h3>{project.title}</h3>
                 <p>{project.description}</p>
